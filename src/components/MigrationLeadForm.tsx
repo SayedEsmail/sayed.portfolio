@@ -80,6 +80,9 @@ export default function MigrationLeadForm() {
                     <option>Vue 2</option>
                     <option>Nuxt 2</option>
                     <option>Vuetify 2</option>
+                    <option>React 16 أو 17</option>
+                    <option>Create React App</option>
+                    <option>Next.js 14 أو أقدم</option>
                     <option>غير متأكد</option>
                 </select>
             </div>

@@ -5,10 +5,10 @@ import { InstagramIcon, WhatsAppIcon } from "@/components/Icons";
 
 export const metadata: Metadata = {
     title: "تحديث المواقع والأنظمة القديمة",
-    description: "ننقل موقعك من فيو أو نكست القديم إلى أحدث إصدار دون توقف، بخطة واضحة.",
+    description: "ننقل موقعك من فيو أو نكست أو رياكت القديم إلى أحدث إصدار دون توقف، بخطة واضحة.",
     openGraph: {
         title: "تحديث المواقع والأنظمة القديمة | Sayed Esmail",
-        description: "ننقل موقعك من فيو أو نكست القديم إلى أحدث إصدار دون توقف، بخطة واضحة.",
+        description: "ننقل موقعك من فيو أو نكست أو رياكت القديم إلى أحدث إصدار دون توقف، بخطة واضحة.",
         type: "website",
         locale: "ar_EG",
     },
@@ -45,7 +45,7 @@ export default function MigrationPage() {
                     تحديث المواقع والأنظمة <span className="inline-block border-b-[6px] border-brand leading-none">القديمة</span>
                 </h1>
                 <p className="m-0 text-[17px] md:text-lg leading-[1.8] text-muted max-w-[620px]">
-                    ننقل مشروعك من فيو أو نكست القديم إلى أحدث إصدار، دون توقف.
+                    ننقل مشروعك من فيو أو نكست أو رياكت القديم إلى أحدث إصدار، دون توقف.
                 </p>
             </section>
 
