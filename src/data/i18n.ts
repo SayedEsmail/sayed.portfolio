@@ -5,7 +5,7 @@ export const ui = {
         nav: {
             label: "Main navigation", menu: "Menu", logo: "Sayed Esmail logo",
             home: "Home", work: "Work", experience: "Experience", articles: "Articles", about: "About", migration: "Migration",
-            pdf: "Portfolio PDF", whatsapp: "WhatsApp", switchTo: "Switch language to Arabic",
+            pdf: "Portfolio PDF", whatsapp: "WhatsApp", switchTo: "Switch language to Arabic", theme: "Switch between light and dark theme",
         },
         hero: {
             pill: "Open to senior and lead roles, and selected freelance projects",
@@ -70,7 +70,7 @@ export const ui = {
         nav: {
             label: "التنقل الرئيسي", menu: "القائمة", logo: "شعار سيد إسماعيل",
             home: "الرئيسية", work: "الأعمال", experience: "الخبرة", articles: "المقالات", about: "نبذة", migration: "تحديث المشاريع",
-            pdf: "Portfolio PDF", whatsapp: "واتساب", switchTo: "تغيير اللغة إلى الإنجليزية",
+            pdf: "Portfolio PDF", whatsapp: "واتساب", switchTo: "تغيير اللغة إلى الإنجليزية", theme: "التبديل بين المظهر الفاتح والداكن",
         },
         hero: {
             pill: "متاح لأدوار أول وقيادة فرق، ولمشاريع حرة مختارة",

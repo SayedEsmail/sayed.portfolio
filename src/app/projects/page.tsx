@@ -22,14 +22,14 @@ export default function ProjectsPage() {
                 <Glow className="-top-48 end-[-160px]" />
                 <div className={`${wrap} pt-[72px] pb-[72px] flex flex-col gap-6`}>
                     <p className={`m-0 ${eyebrow}`}>The work behind the experience</p>
-                    <h1 className={h1Cls}>Company teams.<br /><span className="text-[#F0801A]">Independent projects.</span></h1>
+                    <h1 className={h1Cls}>Company teams.<br /><span className="text-brand-ink">Independent projects.</span></h1>
                     <p className={`${lead} max-w-[650px] text-[17px]`}>A selection of what I’ve built, the problems I worked on, and my contribution to each product.</p>
                     <DownloadLinks />
                     <nav className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4" aria-label="Project categories">
                         {sections.map(section => (
-                            <a key={section.id} href={`#${section.id}`} className={`${card} flex items-center justify-between gap-3 px-6 py-5 font-bold text-[#F3F4F6]`}>
+                            <a key={section.id} href={`#${section.id}`} className={`${card} flex items-center justify-between gap-3 px-6 py-5 font-bold text-ink`}>
                                 <span>{section.id === "company" ? "Company work" : "Freelance projects"}</span>
-                                <span className="text-[#F0801A] text-sm">{work.filter(item => item.category === section.id).length.toString().padStart(2, "0")}</span>
+                                <span className="text-brand-ink text-sm">{work.filter(item => item.category === section.id).length.toString().padStart(2, "0")}</span>
                             </a>
                         ))}
                     </nav>
@@ -53,7 +53,7 @@ export default function ProjectsPage() {
                 <div className={`${wrap} pt-[72px] pb-[72px] flex flex-col gap-3`}>
                     <h2 id="contact-heading" className={h2Cls}>Have a product in mind?</h2>
                     <p className={lead}>Let’s talk about the interface, the users, and what needs to work better.</p>
-                    <a href="mailto:5atab.work@gmail.com" className="self-start font-bold text-[#F0801A]">5atab.work@gmail.com ↗</a>
+                    <a href="mailto:5atab.work@gmail.com" className="self-start font-bold text-brand-ink">5atab.work@gmail.com ↗</a>
                 </div>
             </aside>
         </>

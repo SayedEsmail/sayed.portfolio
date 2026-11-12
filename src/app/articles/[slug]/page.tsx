@@ -56,25 +56,25 @@ export default async function ArticlePage({ params }: PageProps) {
                 <div className={`${wrap} max-w-[1000px] pt-[56px] pb-[64px] flex flex-col gap-6`}>
                     {/* Back Navigation */}
                     <FadeIn delay={100}>
-                        <Link href="/articles" className="group inline-flex items-center gap-2 text-sm font-bold text-[#F0801A]">
+                        <Link href="/articles" className="group inline-flex items-center gap-2 text-sm font-bold text-brand-ink">
                             <span aria-hidden="true" className="motion-safe:transition-transform motion-safe:duration-200 group-hover:-translate-x-1">←</span>
                             Back to Articles
                         </Link>
                     </FadeIn>
                     <FadeIn delay={200}>
-                        <div className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[.14em] text-[#9AA3B2]">
+                        <div className="flex items-center gap-3 text-[11px] font-bold uppercase tracking-[.14em] text-muted">
                             <span>{article.date}</span>
-                            <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-[#F0801A]"></span>
+                            <span aria-hidden="true" className="w-1.5 h-1.5 rounded-full bg-brand"></span>
                             <span>{article.readTime}</span>
                         </div>
                     </FadeIn>
                     <FadeIn delay={300}>
-                        <h1 className="m-0 text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.15] tracking-[-.02em] text-[#F3F4F6]">
+                        <h1 className="m-0 text-3xl sm:text-4xl md:text-5xl font-extrabold leading-[1.15] tracking-[-.02em] text-ink">
                             {article.title}
                         </h1>
                     </FadeIn>
                     <FadeIn delay={300}>
-                        <p className="m-0 text-base sm:text-lg leading-[1.8] text-[#F0801A]">
+                        <p className="m-0 text-base sm:text-lg leading-[1.8] text-brand-ink">
                             {article.subtitle}
                         </p>
                     </FadeIn>
@@ -84,9 +84,9 @@ export default async function ArticlePage({ params }: PageProps) {
             {/* Article Prose Body */}
             <section className={bandAlt} aria-label="Article">
                 <div className={`${wrap} max-w-[1000px] pt-[56px] pb-[72px]`}>
-                    <article className="max-w-none text-[#C9D0DC] text-[15px] sm:text-base leading-[1.9] flex flex-col gap-6">
+                    <article className="max-w-none text-ink-2 text-[15px] sm:text-base leading-[1.9] flex flex-col gap-6">
                         <div
-                            className="space-y-6 whitespace-pre-wrap select-text selection:bg-[#F0801A]/25"
+                            className="space-y-6 whitespace-pre-wrap select-text selection:bg-brand/25"
                             dangerouslySetInnerHTML={{
                                 __html: formatMarkdownContent(article.content)
                             }}
@@ -101,10 +101,10 @@ export default async function ArticlePage({ params }: PageProps) {
                     <div className={`${panel} p-8 flex flex-col sm:flex-row sm:items-center justify-between gap-6`}>
                         <div className="flex flex-col gap-2">
                             <p className={`m-0 ${eyebrow}`}>About the author</p>
-                            <h2 id="author-heading" className="m-0 text-xl font-extrabold text-[#F3F4F6]">
+                            <h2 id="author-heading" className="m-0 text-xl font-extrabold text-ink">
                                 Written by Sayed Esmail
                             </h2>
-                            <p className="m-0 text-sm text-[#9AA3B2]">
+                            <p className="m-0 text-sm text-muted">
                                 Senior Frontend Engineer specializing in Vue &amp; React SaaS architectures.
                             </p>
                         </div>
@@ -133,8 +133,8 @@ function formatMarkdownContent(markdown: string): string {
     let html = markdown;
 
     // Headings
-    html = html.replace(/^### (.*?)$/gm, '<h3 class="text-xl font-extrabold text-[#F3F4F6] mt-6 mb-3">$1</h3>');
-    html = html.replace(/^#### (.*?)$/gm, '<h4 class="text-lg font-bold text-[#F3F4F6] mt-4 mb-2">$1</h4>');
+    html = html.replace(/^### (.*?)$/gm, '<h3 class="text-xl font-extrabold text-ink mt-6 mb-3">$1</h3>');
+    html = html.replace(/^#### (.*?)$/gm, '<h4 class="text-lg font-bold text-ink mt-4 mb-2">$1</h4>');
 
     // Code Blocks (```)
     const codeBlockRegex = /```(\w+)?\n([\s\S]*?)\n```/g;
@@ -143,14 +143,14 @@ function formatMarkdownContent(markdown: string): string {
             .replace(/&/g, "&amp;")
             .replace(/</g, "&lt;")
             .replace(/>/g, "&gt;");
-        return `<pre class="p-5 rounded-xl border border-[#232836] bg-[#0B0D12] text-xs sm:text-sm font-mono text-[#C9D0DC] overflow-x-auto my-5 select-text leading-5">${escapedCode}</pre>`;
+        return `<pre class="p-5 rounded-xl border border-line bg-page text-xs sm:text-sm font-mono text-ink-2 overflow-x-auto my-5 select-text leading-5">${escapedCode}</pre>`;
     });
 
     // Inline Code (`)
-    html = html.replace(/`([^`]+)`/g, '<code class="text-xs font-mono text-[#F0801A] bg-[#F0801A]/10 border border-[#F0801A]/20 px-1.5 py-0.5 rounded">$1</code>');
+    html = html.replace(/`([^`]+)`/g, '<code class="text-xs font-mono text-brand-ink bg-brand/10 border border-brand/20 px-1.5 py-0.5 rounded">$1</code>');
 
     // Bold text (**)
-    html = html.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-bold text-[#F3F4F6]">$1</strong>');
+    html = html.replace(/\*\*([^*]+)\*\*/g, '<strong class="font-bold text-ink">$1</strong>');
 
     return html;
 }

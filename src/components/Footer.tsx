@@ -4,14 +4,14 @@ import { WhatsAppIcon, InstagramIcon } from "./Icons";
 import { useLang } from "./LangProvider";
 import { ui } from "@/data/i18n";
 
-const round = "w-12 h-12 rounded-full flex items-center justify-center bg-[#1A1F2B] text-[#F3F4F6]";
+const round = "w-12 h-12 rounded-full flex items-center justify-center bg-raised text-ink";
 const stroke = { width: 22, height: 22, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2, "aria-hidden": true } as const;
 
 export default function Footer() {
     const { lang } = useLang();
     const t = ui[lang].footer;
     return (
-        <footer dir={lang === "ar" ? "rtl" : "ltr"} lang={lang} className={`${lang === "ar" ? "ar" : ""} relative border-t border-[#232836] bg-[#0B0D12] text-[#F3F4F6]`}>
+        <footer dir={lang === "ar" ? "rtl" : "ltr"} lang={lang} className={`${lang === "ar" ? "ar" : ""} relative border-t border-line bg-page text-ink`}>
             <div className="max-w-[1280px] mx-auto px-4 min-[900px]:px-20 py-7 flex flex-col items-center gap-4">
                 <div className="flex flex-wrap gap-3 justify-center">
                     <a href="https://wa.me/201141688252" aria-label={t.whatsapp} target="_blank" rel="noopener noreferrer" className="w-12 h-12 rounded-full bg-[#25D366] text-white flex items-center justify-center"><WhatsAppIcon size={22} /></a>
@@ -26,7 +26,7 @@ export default function Footer() {
                         <svg {...stroke}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4" /></svg>
                     </a>
                 </div>
-                <p className="m-0 text-xs text-[#9AA3B2]">{t.name}</p>
+                <p className="m-0 text-xs text-muted">{t.name}</p>
             </div>
         </footer>
     );

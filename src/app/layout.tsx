@@ -3,6 +3,7 @@ import { Cairo, Geist, Geist_Mono } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { LangProvider } from "@/components/LangProvider";
+import { themeInitScript } from "@/components/theme";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -58,9 +59,15 @@ export default function RootLayout({
     return (
         <html
             lang="en"
-            className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} h-full antialiased dark`}
+            className={`${geistSans.variable} ${geistMono.variable} ${cairo.variable} h-full antialiased`}
+            data-theme="dark"
+            suppressHydrationWarning
         >
-            <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-[#F0801A]/25 selection:text-[#F3F4F6] font-sans">
+            <head>
+                {/* Sets data-theme before paint; suppressHydrationWarning covers the attribute it changes. */}
+                <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+            </head>
+            <body className="min-h-full flex flex-col bg-background text-foreground selection:bg-brand/25 selection:text-ink font-sans">
                 <a className="skip-link" href="#main-content">Skip to content</a>
                 <LangProvider>
                     <Navbar />

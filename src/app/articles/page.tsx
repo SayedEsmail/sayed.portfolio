@@ -37,21 +37,21 @@ export default function ArticlesPage() {
                             <FadeIn key={article.slug} delay={100 * (index + 1)} className="flex">
                                 <article className={`${card} group relative overflow-hidden flex flex-col w-full`}>
                                     {article.cover && (
-                                        <div className="relative aspect-[16/9] overflow-hidden rounded-t-[20px] bg-[#0F1218]">
+                                        <div className="relative aspect-[16/9] overflow-hidden rounded-t-[20px] bg-page-alt">
                                             <Image src={article.cover} alt="" fill unoptimized sizes="(max-width: 619px) 100vw, (max-width: 1023px) 50vw, 33vw" className="object-cover motion-safe:transition-transform motion-safe:duration-500 motion-safe:group-hover:scale-[1.03]" />
-                                            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-[#12151C] to-transparent" />
+                                            <div aria-hidden="true" className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-surface to-transparent" />
                                         </div>
                                     )}
                                     <div className="p-6 flex flex-col gap-3 flex-1">
-                                        <div className="flex justify-between text-[11px] text-[#9AA3B2]"><span>{article.date}</span><span>{article.readTime}</span></div>
-                                        <h2 className="m-0 text-base font-extrabold leading-[1.6] text-[#F3F4F6]">
+                                        <div className="flex justify-between text-[11px] text-muted"><span>{article.date}</span><span>{article.readTime}</span></div>
+                                        <h2 className="m-0 text-base font-extrabold leading-[1.6] text-ink">
                                             <Link href={`/articles/${article.slug}`}>
                                                 <span className="absolute inset-0" aria-hidden="true" />
                                                 {article.title}
                                             </Link>
                                         </h2>
-                                        <p className="m-0 text-sm leading-[1.8] text-[#9AA3B2]">{article.subtitle}</p>
-                                        <span className="mt-auto pt-2 text-sm font-bold text-[#F0801A]">Read Article <span aria-hidden="true">→</span></span>
+                                        <p className="m-0 text-sm leading-[1.8] text-muted">{article.subtitle}</p>
+                                        <span className="mt-auto pt-2 text-sm font-bold text-brand-ink">Read Article <span aria-hidden="true">→</span></span>
                                     </div>
                                 </article>
                             </FadeIn>
