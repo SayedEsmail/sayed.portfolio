@@ -9,7 +9,7 @@ export const ui = {
         },
         hero: {
             pill: "Open to senior and lead roles, and selected freelance projects",
-            kicker: "Senior Frontend / Full-Stack Engineer · Cairo, Egypt",
+            kicker: "Senior Frontend & Full-Stack Engineer. I build web products end to end.",
             h1: ["I’m ", "Sayed", ", I build web products that ", "work"],
             sub: "I build and lead the frontends behind SaaS products: live fleet tracking for school transport at Routz, a multi-tenant innovation platform at Untap, and my own tutoring marketplace, Zads. Vue, React, Next.js, and TypeScript, with Arabic and English interfaces built right-to-left first. I work with teams in Egypt, the Gulf, and Europe.",
             seeWork: "See my work", talk: "Talk to me", photoAlt: "Sayed Esmail",
