@@ -101,7 +101,7 @@ export const projects: Project[] = [
             "Dashboard screens are from the production operator app of a live tenant, captured in November 2026 outside school hours. Parent, child and driver names and plate numbers are pixelated. The mobile screens are from the public site at routz.me.",
         role: "Senior Full-Stack Engineer at Schoolz",
         period: "Jan 2025 – present",
-        team: "Part-time consultant until Apr 2026, full-time since May 2026. I own the web frontend and the real-time services.",
+        team: "Started as a consultant and helped build the engineering team (5 engineers). Part-time consultant until Apr 2026, full-time since May 2026. I own the web frontend and the real-time services.",
         summary:
             "Routz is Schoolz's cloud platform for school and corporate transport in Egypt and the region. Operators plan routes and trips, follow vehicles live, and sell subscriptions to families; drivers and passengers use the Routz and Routz Captain mobile apps. I joined in January 2025 and built the Vue 3 web application from the first screen: the admin and client dashboards, the live tracking and chat layer over custom Node.js socket services, and the passenger subscription flow with online payment.",
         featured: true,
@@ -109,7 +109,7 @@ export const projects: Project[] = [
         problem:
             "A school or company transport team runs dozens of daily trips with drivers, assistants, stops, and passengers that change every week. The control room needs one live view of every active vehicle, families want to know where the bus is and to pay for their seat without calling the office, and drivers need clear instructions trip by trip. All of this has to work in Arabic and English, because the operators and families are in Egypt and the Gulf.\n\nWhen I joined, the web application did not exist yet. The brief was to build the operator dashboards from the ground up while the real-time features were designed at the same time.",
         architecture:
-            "The web application is a Vue 3 single-page app with two surfaces: an admin dashboard for Schoolz and a client dashboard for each operator. Both are built from one shared component library and a set of composables, so every screen works in Arabic (right-to-left) and English.\n\nLive data comes from custom Node.js socket services that I built end to end: the driver app pushes GPS positions, the services fan them out to the dashboards and the passenger app, and the same channel carries the in-app chat between operators, passengers, and drivers on web and mobile. Mapping and geocoding APIs provide route planning, stop search, and the live map. Passenger subscriptions run through an in-app flow (registration, package selection, PayTabs online payment) that feeds the operator's billing screens.",
+            "The web application is a Vue 3 single-page app with two surfaces: an admin dashboard for Schoolz and a client dashboard for each operator. Both are built from one shared component library and a set of composables, so every screen works in Arabic (right-to-left) and English.\n\nLive data comes from custom Node.js socket services that I built end to end: the driver app pushes GPS positions, the services fan them out to the dashboards and the passenger app, and the same channel carries the in-app chat between operators, passengers, and drivers on web and mobile, used by the operations team, drivers, and riders. Mapping and geocoding APIs provide route planning, stop search, and the live map. Passenger subscriptions run through an in-app flow (registration, package selection, PayTabs online payment) that feeds the operator's billing screens.",
         architectureDiagram: `Routz web app (Vue 3, Arabic/English)
         ├── Admin dashboard (Schoolz) · Client dashboard (operators)
         ├── Shared components and composables (RTL-first)
@@ -130,7 +130,7 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
             { name: "Arabic and English", role: "Right-to-left first, shared components and composables" },
         ],
         scope:
-            "I own the web frontend: the admin and client dashboards from the first commit, the shared component library, and the frontend workflows for drivers, trips, billing, and subscriptions. I also built the real-time layer across the stack: the socket services and the tracking and chat features that run in the dashboards and inside the mobile apps. The native mobile apps themselves are built by the mobile team.",
+            "I own the web frontend: the admin and client dashboards from the first commit, the shared component library, and the frontend workflows for drivers, trips, billing, and subscriptions. I also built the real-time layer across the stack: the socket services and the tracking and chat features that run in the dashboards and inside the mobile apps. I also contributed chat, subscription, and location-tracking features to the Flutter rider and driver apps (10K+ downloads on Google Play).",
         challenges: [
             {
                 title: "A live view of every active trip",
@@ -199,7 +199,7 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
         title: "Untap",
         subtitle: "Multi-tenant platform for hiring, innovation programs, competitions, and grants",
         description:
-            "A multi-tenant SaaS platform that runs hiring campaigns, innovation challenges, awards, and grant programs. I led the Vue 3 frontend that serves the admin, customer portal, and public-site experiences, first as the main contributor and from January 2025 as Frontend Team Lead.",
+            "A multi-tenant SaaS platform that runs hiring campaigns, innovation challenges, awards, and grant programs. I led the frontend, with the admin, customer portal, and public site built as one Vue 3 codebase, first as the main contributor and from January 2025 as Frontend Team Lead.",
         tags: ["Vue 3", "Multi-tenant SaaS", "SurveyJS", "GrapesJS", "AI screening", "Stripe", "ISO 27001"],
         heroImage: "/projects/untap/tour-admin-overview.png",
         screenshots: [
@@ -250,13 +250,13 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
         period: "Dec 2022 – Apr 2026",
         team: "Frontend Team Lead from Jan 2025: architecture decisions, code reviews, and mentoring.",
         summary:
-            "Untap gives organizations one platform to run hiring campaigns, innovation challenges, awards, and grant programs; its site reports more than 400 programs, one million participants, and 100 customers. Each client gets its own branded platform on a subdomain or custom domain. I joined in December 2022, became the main frontend contributor, and led the frontend team from January 2025 until I left in April 2026. The work ranged from the multi-tenant foundation to the AI layer, payments, performance, and the security remediation behind the company's ISO 27001 certificate.",
+            "Untap gives organizations one platform to run hiring campaigns, innovation challenges, awards, and grant programs; it serves 120+ organizations and 1M+ participants across 500+ programs. Each client gets its own branded platform on a subdomain or custom domain. I joined in December 2022, became the main frontend contributor, and led the frontend team from January 2025 until I left in April 2026. The work ranged from the multi-tenant foundation to the AI layer, payments, performance, and the security remediation behind the company's ISO 27001 certificate.",
         featured: true,
         order: 2,
         problem:
-            "A hiring team, an innovation office, and a national award run very different programs, yet all of them need the same building blocks: a branded public site, a submission form, rounds of evaluation with judges and rubrics, and reporting. Untap had to serve dozens of clients, each with its own theme, roles, domain, and configuration, from one product.\n\nOn the frontend that meant one codebase for three experiences (admin, customer dashboard, public portal), builders that program teams could use without developers, and dashboards that stayed fast as the data grew.",
+            "A hiring team, an innovation office, and a national award run very different programs, yet all of them need the same building blocks: a branded public site, a submission form, rounds of evaluation with judges and rubrics, and reporting. Untap had to serve 120+ organizations, each with its own theme, roles, domain, and configuration, from one product.\n\nOn the frontend that meant one codebase for three experiences (admin, customer dashboard, public portal), builders that program teams could use without developers, and dashboards that stayed fast as the data grew.",
         architecture:
-            "One Vue 3 codebase serves the three experiences. At boot the app reads the subdomain and routes into the admin, the client dashboard, or the public portal; per-client theme, permission roles, and runtime configuration are loaded for that tenant, so dozens of distinct client deployments run from the same build.\n\nProgram teams configure their programs through two builders I customized heavily: a schema-driven submission and evaluation form builder on SurveyJS, and a drag-and-drop page builder on GrapesJS. On top of them I added an AI layer that generates forms and pages from a prompt and screens participant submissions before judge review. Stripe lets clients charge participants for submissions.\n\nInitial dashboard load dropped by 40% after Vite build optimization, route-level code splitting, and a state-management refactor. During the ISO 27001:2022 certification I owned the frontend remediation: auth tokens moved from localStorage to HTTP-only cookies and vulnerable dependencies were replaced until the audit passed.",
+            "One Vue 3 codebase serves the three experiences. At boot the app reads the subdomain and routes into the admin, the client dashboard, or the public portal; per-client theme, permission roles, and runtime configuration are loaded for that tenant, so 120+ organizations run from the same build.\n\nProgram teams configure their programs through two builders I customized heavily: a schema-driven submission and evaluation form builder on SurveyJS, and a drag-and-drop page builder on GrapesJS. The form builder sits behind every program's submission and judging forms, and the page builder cut custom landing pages from days of coding to hours. On top of them I added an AI layer that generates forms and pages from a prompt and screens participant submissions before judge review. Stripe lets clients charge participants for submissions.\n\nInitial dashboard load dropped by 40% after Vite build optimization, route-level code splitting, and a state-management refactor. During the ISO 27001:2022 certification I owned the frontend remediation: I closed 10+ findings: auth tokens moved from localStorage to HTTP-only cookies and vulnerable dependencies were replaced until the audit passed.",
         architectureDiagram: `One Vue 3 codebase, routed by subdomain at boot
         ├── Admin (Untap staff)
         ├── Client dashboard (per tenant: theme · roles · runtime config)
@@ -283,7 +283,7 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
             "Promoted to Frontend Team Lead in January 2025 after becoming the primary frontend contributor. I set the frontend standards, reviewed the team's pull requests, and paired with engineers on the harder pieces: tenant configuration, the builders, and the performance work.",
         challenges: [
             {
-                title: "Dozens of clients from one codebase",
+                title: "120+ organizations from one codebase",
                 solution:
                     "Designed the multi-tenant foundation: subdomain-based routing into the three experiences, per-client theming, permission roles, and runtime configuration loaded per tenant.",
             },
@@ -300,7 +300,7 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
             {
                 title: "Passing the ISO 27001:2022 audit on the frontend",
                 solution:
-                    "Moved auth tokens from localStorage to HTTP-only cookies and replaced vulnerable dependencies, iterating with the auditors until the certificate was granted.",
+                    "Closed 10+ findings: moved auth tokens from localStorage to HTTP-only cookies and replaced vulnerable dependencies, iterating with the auditors until the certificate was granted.",
             },
             {
                 title: "Charging participants",
@@ -310,7 +310,7 @@ Subscriptions: in-app registration → package → PayTabs payment → billing`,
         ],
         impact: [
             { metric: "Initial dashboard load", value: "40% faster after build, routing, and state changes" },
-            { metric: "Client deployments", value: "Dozens of branded platforms from one codebase" },
+            { metric: "Organizations served", value: "120+ organizations on one codebase" },
             { metric: "Security", value: "Frontend remediation accepted for ISO 27001:2022" },
             { metric: "Program authoring", value: "Form and page builders with AI generation and screening" },
         ],

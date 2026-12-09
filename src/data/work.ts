@@ -29,10 +29,12 @@ export const work: WorkItem[] = [
         description:
             "Schoolz's fleet-management and school-transportation platform. I built the Vue 3 web application from the ground up, with admin and client dashboards, and own its real-time layer.",
         contributions: [
-            "Built the real-time layer end to end: live GPS tracking of active trips and an in-app chat (web backend and frontend plus the mobile apps) connecting operators, passengers, and drivers over custom Node.js socket services.",
+            "Built the real-time layer end to end: live GPS tracking of active trips and an in-app chat (web backend and frontend plus the mobile apps) connecting operators, passengers, and drivers over custom Node.js socket services, and used by the operations team, drivers, and riders.",
             "Shipped the passenger self-service subscription flow: in-app registration, package selection, and online payment through PayTabs, plus operator workflows for drivers, trips, and billing.",
             "Integrated mapping and geocoding APIs for route planning, location search, and map interactions.",
             "Established shared Vue components and composables for a bilingual Arabic and English interface.",
+            "Contributed chat, subscription, and location-tracking features to the Flutter rider and driver apps (10K+ downloads on Google Play).",
+            "Started as a consultant and helped build the engineering team (5 engineers).",
         ],
         tags: ["Vue 3", "Node.js sockets", "Live chat", "GPS tracking", "PayTabs", "Arabic/English"],
         image: {
@@ -51,14 +53,14 @@ export const work: WorkItem[] = [
         period: "Dec 2022–Apr 2026",
         role: "Senior Frontend Engineer / Frontend Team Lead",
         description:
-            "A multi-tenant SaaS platform for competitions, innovation programs, and grant management, bringing admin, customer portal, and public-site experiences into one Vue codebase.",
+            "A multi-tenant SaaS platform for competitions, innovation programs, and grant management, serving 120+ organizations and 1M+ participants across 500+ programs. Admin, customer portal, and public site are built as one Vue 3 codebase.",
         contributions: [
             "Became the primary frontend contributor and was promoted to Frontend Team Lead in January 2025, owning architecture decisions, code reviews, and engineer mentoring.",
-            "Designed the multi-tenant foundation for client theming, permission roles, and runtime configuration, supporting dozens of distinct client deployments from one codebase.",
-            "Delivered a schema-driven form builder and drag-and-drop page builder on SurveyJS and GrapesJS, then added an AI layer so clients generate forms and pages from a prompt and run AI screening of submissions before judge review.",
+            "Designed the multi-tenant foundation for client theming, permission roles, and runtime configuration, so the platform serves 120+ organizations from one codebase.",
+            "Delivered the schema-driven form builder (SurveyJS) behind every program's submission and judging forms, and a drag-and-drop page builder (GrapesJS) that cut custom landing pages from days of coding to hours; then added AI that generates forms and pages from a prompt and screens submissions before judge review.",
             "Integrated Stripe so clients can charge participants for submissions.",
             "Improved initial dashboard load time by 40% through Vite build optimization, route-level code splitting, and state-management refactoring.",
-            "Owned frontend security remediation during the ISO 27001:2022 certification: moved auth tokens from localStorage to HTTP-only cookies and replaced vulnerable dependencies until the certificate was granted.",
+            "Owned frontend security remediation through the ISO 27001:2022 certification, closing 10+ findings: moved auth tokens from localStorage to HTTP-only cookies and replaced vulnerable dependencies until the certificate was granted.",
         ],
         tags: ["Vue 3", "Multi-tenant SaaS", "SurveyJS", "GrapesJS", "AI screening", "Stripe", "ISO 27001"],
         image: {
@@ -114,16 +116,16 @@ export const work: WorkItem[] = [
         slug: "earlier-agency-work",
         title: "Earlier Agency Work",
         category: "company",
-        employer: "MoreCreative, Enjaz (KSA), MTC (Qatar), and Webdivs",
+        employer: "Enjaz (KSA), MTC (Qatar), and Webdivs",
         period: "2014–2018",
         role: "Frontend / Web Developer",
         description:
-            "Where I started: client websites and storefronts at four agencies, including Enjaz in Saudi Arabia and MTC in Qatar, for customers across the MENA region.",
+            "Where I started: client websites and storefronts at three agencies, including Enjaz in Saudi Arabia and MTC in Qatar, for customers across the MENA region.",
         contributions: [
-            "Designed and built WordPress, WooCommerce, and Shopify websites and storefronts for agency clients.",
+            "Designed and built WordPress and WooCommerce websites and storefronts for agency clients.",
             "Integrated third-party APIs into client sites.",
         ],
-        tags: ["WordPress", "WooCommerce", "Shopify", "API integration"],
+        tags: ["WordPress", "WooCommerce", "API integration"],
         image: {
             src: "/covers/earlier-agency-work.svg",
             alt: "Storefront and browser window cover illustration for earlier agency work",
