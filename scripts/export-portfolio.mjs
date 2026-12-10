@@ -7,7 +7,10 @@ const session = "portfolio-export";
 const args = ["--yes", "agent-browser", "--session", session];
 if (process.env.CHROME_PATH) args.push("--executable-path", process.env.CHROME_PATH);
 function browser(...command) {
-    const result = spawnSync("npx", [...args, ...command], { stdio: "inherit" });
+    // On Windows npx is a .cmd file that needs a shell, so quote every argument there.
+    const win = process.platform === "win32";
+    const all = [...args, ...command];
+    const result = spawnSync("npx", win ? all.map(arg => `"${arg}"`) : all, { stdio: "inherit", shell: win });
     if (result.status !== 0) throw new Error(`Portfolio export failed: ${command[0]}`);
 }
 try {
