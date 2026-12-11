@@ -167,6 +167,7 @@ export const work: WorkItem[] = [
             "Bilingual reports with share links and badges, AI summaries and an assistant running on my own server, a GitHub-login admin, and Caddy on my VPS.",
         ],
         tags: ["Next.js 16", "TypeScript", "Prisma", "Neon PostgreSQL", "Ollama", "Vitest", "Caddy"],
+        caseStudy: "/projects/sitesonar",
         liveUrl: "https://check.webdivs.com",
     },
     {
