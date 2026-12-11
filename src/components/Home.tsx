@@ -13,11 +13,13 @@ const DEVTO_COVER = "/covers/articles/vuetify-2-to-vue-3.svg";
 const WA = "https://wa.me/201141688252";
 const DEVTO = "https://dev.to/sayedesmail/what-migrating-a-vuetify-2-dashboard-to-vue-3-actually-took-2nih";
 
-// Technologies named in the existing work and project data.
+// Matches the approved CV skills block.
 const skills = [
-    "Vue 3", "Nuxt 3", "Vuetify", "Pinia", "React", "Next.js 16", "TypeScript", "Angular", "Node.js", "Express", "NestJS",
-    "Prisma", "PostgreSQL", "Stripe", "SurveyJS", "GrapesJS", "CASL", "next-intl", "Arabic/English RTL", "Vitest", "Playwright",
-    "GitHub Actions", "Docker", "WordPress", "Shopify", "Sylius",
+    "Vue 3", "Pinia", "Vuetify", "Nuxt 3", "React", "Redux", "Zustand", "MUI", "Next.js 16", "Angular", "TypeScript", "JavaScript",
+    "Tailwind CSS", "Node.js", "Express", "Socket.IO", "Laravel", "Prisma", "PostgreSQL", "MySQL", "Redis", "REST APIs", "Firebase",
+    "Multi-tenant SaaS", "WebSockets", "CASL", "SurveyJS", "GrapesJS", "Arabic/English RTL", "Vitest", "Jest", "Playwright",
+    "GitHub Actions", "Docker", "Vite", "Vercel", "Linux VPS (Caddy)", "Sentry", "AWS S3", "Ollama", "Claude Code", "Stripe",
+    "Google Meet & Calendar", "Google Maps", "Flutter",
 ];
 
 const card = "pf-card bg-surface border border-line rounded-[20px]";

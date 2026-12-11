@@ -6,16 +6,16 @@ import ContactLinks from "@/components/ContactLinks";
 import Glow from "@/components/Glow";
 import { wrap, bandBase, bandAlt, card, panel, eyebrow, h1Cls, h2Cls, lead } from "@/components/ui";
 
-export const metadata: Metadata = { title: "About & Experience", description: "Sayed Esmail, Senior Frontend Engineer based in Cairo. More than ten years building Vue, React, SaaS, and commerce experiences." };
+export const metadata: Metadata = { title: "About & Experience", description: "Sayed Esmail, Senior Frontend Engineer based in Cairo. More than ten years building Vue.js, React, Next.js, and SaaS products." };
 
 export default function AboutPage() {
     return <>
         <header className={bandBase}>
             <Glow className="-top-48 end-[-160px]" />
             <div className={`${wrap} pt-[72px] pb-[72px] flex flex-col gap-6`}>
-                <p className={`m-0 ${eyebrow}`}>Cairo, Egypt / Working since 2014</p>
+                <p className={`m-0 ${eyebrow}`}>Cairo, Egypt / Working since 2015</p>
                 <h1 className={h1Cls}>Engineering interfaces.<br /><span className="text-brand-ink">Understanding products.</span></h1>
-                <p className={`${lead} max-w-[650px] text-[17px]`}>I’m Sayed Esmail, a Senior Frontend / Full-Stack Engineer in Cairo. I started in 2014 building WordPress and WooCommerce sites for agencies in Egypt, Saudi Arabia, and Qatar, moved into product work at Botme and AutoTager, and have built and led the frontends of SaaS platforms since 2022: Untap, where I led the frontend team, and now Routz at Schoolz. I studied philosophy before I wrote code, which is probably why I care about naming things well.</p>
+                <p className={`${lead} max-w-[650px] text-[17px]`}>I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience and my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code and work comfortably across Node.js and Laravel backends. Based in Cairo (UTC+2), open to remote work and to relocating.</p>
                 <DownloadLinks />
             </div>
         </header>
@@ -42,7 +42,7 @@ export default function AboutPage() {
                 <article className={`${panel} p-6 flex flex-col gap-3`}>
                     <p className={`m-0 ${eyebrow}`}>Alongside company work</p>
                     <h2 className="m-0 text-2xl font-extrabold text-ink">Independent projects</h2>
-                    <p className="m-0 text-sm leading-[1.8] text-ink-2">I’m the founder and full-stack engineer behind Zads, a personal education product started in 2024. Explore Zads and Fleet Billing, a school-bus subscriptions and billing project, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.</p>
+                    <p className="m-0 text-sm leading-[1.8] text-ink-2">I’m the founder and full-stack engineer behind Zads, a live tutoring marketplace I built alongside employment. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.</p>
                     <Link className="text-link mt-auto self-start !text-sm" href="/projects#freelance">Explore freelance work →</Link>
                 </article>
                 <article className={`${panel} p-6 flex flex-col gap-3`}>
