@@ -107,9 +107,9 @@ export const projects: Project[] = [
         featured: true,
         order: 1,
         problem:
-            "A school or company transport team runs dozens of daily trips with drivers, assistants, stops, and passengers that change every week. The control room needs one live view of every active vehicle, families want to know where the bus is and to subscribe without calling the office, and drivers need clear instructions trip by trip. All of this has to work in Arabic and English, because the operators and families are in Egypt and the Gulf.\n\nI joined in January 2025 and was involved from day one in planning the product and choosing its stack. The real-time features and the operator dashboards were designed together.",
+            "A school or company transport team runs many daily trips. Drivers, stops, and riders change every week. The control room needs one live view of every active vehicle. Families want to know where the bus is and to subscribe without calling the office. Drivers need clear instructions trip by trip. Everything has to work in Arabic and English, because operators and families are in Egypt and the Gulf.\n\nI joined in January 2025 and was involved from day one in planning the product and choosing its stack. The real-time features and the operator dashboards were designed together.",
         architecture:
-            "Routz has four parts. The web dashboards are Vue 3 (JavaScript): a super-admin dashboard for Schoolz and a client dashboard for each operator, built from one shared component library so every screen works in Arabic (right-to-left) and English. The backend is a Laravel API on MySQL and Redis. Live data comes from a separate Node.js Socket.IO service: the driver app pushes GPS positions, the service fans them out to the dashboards and the rider app, and the same channel carries the in-app chat between operators, riders, and drivers on web and mobile. The rider and driver apps are Flutter, with Firebase notifications.\n\nI built live trip tracking and chat across all four layers. I also built the operations-management module end to end, where each client's team follows riders, trips, drivers, and expiring subscriptions with analytics, plus a full subscription flow in the dashboard for riders who don't use the mobile apps. Role-based access control (CASL) and Sentry error monitoring cover the dashboards, and GitHub Actions pipelines run tests, security checks, and deployments.",
+            "Routz has four parts. The web dashboards are Vue 3 (JavaScript): a super-admin dashboard for Schoolz and a client dashboard for each operator, built on one shared component library. Every screen works in Arabic (right-to-left) and English. The backend is a Laravel API on MySQL and Redis. The rider and driver apps are Flutter, with Firebase notifications.\n\nLive data comes from a separate Node.js Socket.IO service. The driver app pushes GPS positions, and the service sends them to the dashboards and the rider app. The same channel carries the in-app chat between operators, riders, and drivers. I built live tracking and chat across all four parts.\n\nI also built the operations-management module end to end. Each client's team follows riders, trips, drivers, and expiring subscriptions, with analytics. A full subscription flow in the dashboard covers riders who don't use the mobile apps. The dashboards use role-based access control (CASL) and Sentry error monitoring. GitHub Actions pipelines run tests, security checks, and deployments.",
         architectureDiagram: `Vue 3 dashboards (JavaScript, Arabic/English)
         ├── Super-admin dashboard (Schoolz) · Client dashboards (operators)
         └── Shared components · CASL roles · Sentry
@@ -153,7 +153,7 @@ Flutter rider and driver apps · Firebase notifications`,
         challenges: [
             {
                 title: "A live view of every active trip",
-                solution: "Built live trip tracking across the Node.js Socket.IO service, the Laravel API, the Vue dashboard, and the Flutter apps, so operators follow vehicles as they move instead of refreshing a list.",
+                solution: "Built live trip tracking across the Socket.IO service, Laravel API, Vue dashboard, and Flutter apps, so operators follow vehicles as they move.",
             },
             {
                 title: "Chat between operators, riders, and drivers",
@@ -169,7 +169,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 title: "Safe access and a reliable pipeline",
-                solution: "Added role-based access control with CASL, set up Sentry error monitoring, and co-built the GitHub Actions pipelines: automated tests, dashboard security tests, secret scanning on every pull request, and staging and production deployments.",
+                solution: "Added role-based access control (CASL) and Sentry monitoring, and co-built the GitHub Actions pipelines: tests, security checks, and deployments.",
             },
             {
                 title: "One interface in two directions",
@@ -277,13 +277,13 @@ Flutter rider and driver apps · Firebase notifications`,
         team:
             "Senior Frontend Engineer from Dec 2022; Frontend Team Lead from Jan 2025 (about four engineers): architecture decisions, code reviews, coaching, and owning critical production issues.",
         summary:
-            "Untap gives organizations one platform to run innovation programs, competitions, hackathons, and grants, with courses, mentorship, and events; it serves 120+ organizations and 1M+ participants. Each client gets its own branded platform on a subdomain or custom domain. I joined in December 2022, became the main frontend contributor, and led the frontend team from January 2025 until I left in April 2026. The work ranged from the multi-tenant foundation to the builders, the AI features, a Node.js service for per-client SEO, the mentorship module, performance, and the frontend security fixes for the external ISO 27001:2022 audit.",
+            "Untap gives organizations one platform to run innovation programs, competitions, hackathons, and grants, with courses, mentorship, and events. It serves 120+ organizations and 1M+ participants, and each client gets its own branded portal on its own domain. I joined in December 2022 as Senior Frontend Engineer and led the frontend team from January 2025 until I left in April 2026. My work covered the builders, the AI features, a Node.js service for per-client SEO, and the mentorship module. It also covered performance and the frontend fixes for the external ISO 27001:2022 audit.",
         featured: true,
         order: 2,
         problem:
-            "An innovation office, a hackathon organizer, and a national award run very different programs, yet all of them need the same building blocks: a branded public portal, a submission form, rounds of evaluation with judges and rubrics, and reporting. Untap had to serve 120+ organizations, each with its own theme, roles, domain, and configuration, from one product.\n\nOn the frontend that meant one codebase for three experiences (super-admin, client dashboard, client portal), builders that program teams could use without developers, and screens that stayed fast as the data grew.",
+            "An innovation office, a hackathon organizer, and a national award run very different programs. All of them need the same building blocks: a branded portal, a submission form, rounds of evaluation with judges, and reporting. Untap had to serve 120+ organizations from one product, each with its own theme, roles, domain, and configuration.\n\nOn the frontend that meant one codebase for three experiences and builders that program teams could use without developers. It also meant screens that stayed fast as the data grew.",
         architecture:
-            "One Vue 3 codebase (JavaScript) serves the super-admin, the client dashboard, and each client's portal on its own domain. At boot the app reads the domain and routes into the right experience; per-client theme, permission roles, and runtime configuration are loaded for that tenant, so 120+ organizations run from the same build.\n\nProgram teams configure their programs through two builders I customized heavily: a form builder on SurveyJS for submission and judging forms, and a page builder on GrapesJS that cut landing pages from days of coding to hours. With the backend team I added AI features on top: forms and pages generated or edited from a prompt, and criteria-based AI screening of submissions before manual judging. I also built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events, and Stripe for paid submissions.\n\nSearch and link previews needed per-client meta and Open Graph data, which a client-rendered Vue app cannot serve. The requirement arrived once the platform was already built, and the options were to rebuild the portal in Next.js or to add a server-side layer. I proposed the second and wrote the Node.js service myself: it renders each platform's and program's meta and Open Graph data into the Vue pages on request.\n\nFor performance I virtualized the submissions table, the heaviest screen, with settings for on-demand columns and lighter API payloads agreed with the backend, and I cut the CI build from 7 to about 3.5 minutes. For the external ISO 27001:2022 audit I fixed 10+ frontend findings: auth tokens moved from localStorage to HTTP-only cookies, and outdated or untrusted packages were updated or replaced.",
+            "One Vue 3 codebase (JavaScript) serves the super-admin, the client dashboard, and each client's portal on its own domain. At boot the app reads the domain and routes into the right experience. Each tenant loads its own theme, permission roles, and runtime configuration, so 120+ organizations run from the same build.\n\nProgram teams set up their programs with two builders that I customized heavily. The form builder on SurveyJS handles submission and judging forms. The page builder on GrapesJS cut landing pages from days of coding to hours. With the backend team I added AI features on top: forms and pages generated or edited from a prompt, and criteria-based screening of submissions before manual judging. I also built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events, and Stripe for paid submissions.\n\nSearch and link previews needed per-client meta and Open Graph data, which a client-rendered Vue app cannot serve. The requirement arrived midway through the project. The options were to rebuild the portal in Next.js or to add a server-side layer. I proposed the second and wrote the Node.js service myself. It renders each platform's and program's meta and Open Graph data into the Vue pages on request.\n\nFor performance I virtualized the submissions table, the heaviest screen, with settings for on-demand columns and lighter API payloads agreed with the backend. I also cut the CI build from 7 to about 3.5 minutes. For the external ISO 27001:2022 audit I fixed 10+ frontend findings. Auth tokens moved from localStorage to HTTP-only cookies, and outdated or untrusted packages were updated or replaced.",
         architectureDiagram: `One Vue 3 codebase (JavaScript), routed by domain at boot
         ├── Super-admin (Untap staff)
         ├── Client dashboard (per tenant: theme · roles · runtime config)
@@ -324,7 +324,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
         ],
         scope:
-            "I joined as Senior Frontend Engineer, helped plan the dashboard and choose its stack, and led the frontend team from January 2025 while staying hands-on. Mine: the builders and their customization, the AI features (with the backend team), the Node.js SEO service, the mentorship module and its integrations, the submissions table and CI work, and the frontend security fixes. Courses and events were built by the team I led. Backend services and the AI models came from the backend team; I integrated them. Frontend tests were written by teammates.",
+            "I joined as Senior Frontend Engineer, helped plan the dashboard and choose its stack, and led the frontend team from January 2025 while staying hands-on. My own work: the builders, the AI features (with the backend team), the Node.js SEO service, the mentorship module, the submissions table and CI work, and the frontend security fixes. The team I led built courses and events. The backend team built the services and the AI models, and I integrated them. Teammates wrote the frontend tests.",
         leadership:
             "Led the frontend team (about four engineers) from January 2025: architecture decisions, code reviews, and coaching, while staying hands-on and owning critical production issues.",
         challenges: [
@@ -334,11 +334,11 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 title: "Builders that non-developers can use",
-                solution: "Customized SurveyJS and GrapesJS heavily, then added AI with the backend team so program teams generate a form or a page from a prompt and let AI screen submissions before judges see them.",
+                solution: "Customized SurveyJS and GrapesJS heavily. With the backend team, added AI so program teams generate a form or page from a prompt and screen submissions before judges see them.",
             },
             {
                 title: "Per-client SEO without a rewrite",
-                solution: "The requirement arrived mid-project. Instead of rebuilding the portal in Next.js, I proposed and wrote a server-side Node.js service that renders each platform's and program's meta and Open Graph data into the Vue pages on request.",
+                solution: "The requirement arrived midway through the project. Instead of rebuilding the portal in Next.js, I proposed and wrote a Node.js service that renders each platform's and program's meta and Open Graph data into the Vue pages on request.",
             },
             {
                 title: "The heaviest screen and a slow pipeline",
@@ -446,7 +446,7 @@ Flutter rider and driver apps · Firebase notifications`,
         problem:
             "Families need a way to find nearby teachers and ask for lessons, and teachers need a place to present their subjects. Zads brings teacher discovery, location-aware search, pricing logic, and a contact-request flow into one product, with zero commission and with teacher phone numbers protected until a request is accepted.",
         architecture:
-            "A Next.js 16 App Router app (TypeScript, 42 routes) on Vercel serves four role areas: visitor, client, teacher, and admin. Every route lives under /[locale], with next-intl for Arabic (right-to-left) and English, Auth.js v5 for phone-and-password sign-in, and CASL for roles. The app talks to a Node.js and Express API through a same-origin proxy, so the browser never sees the API origin or a long-lived token. The API uses Prisma on PostgreSQL (Neon), zod validation, role guards, and Firebase push notifications.\n\nPrivacy is a contract: teacher phone numbers are never returned to a client until a contact request is accepted, through an explicit response allowlist and a masking layer, and tests assert it per endpoint. Contact requests follow a small state machine (pending, then accepted or rejected) and creation is idempotent, so a double tap never creates two requests.\n\nThe first version, in January 2026, was two Nuxt 3 and Vuetify apps. I rebuilt it as the single Next.js 16 app, with AI-assisted development that I planned and reviewed. The migration is finished and the old apps are archived in the repository.",
+            "A Next.js 16 App Router app (TypeScript, 42 routes) on Vercel serves four role areas: visitor, client, teacher, and admin. Every route lives under /[locale]. next-intl handles Arabic (right-to-left) and English, Auth.js v5 handles phone-and-password sign-in, and CASL handles roles. The app reaches a Node.js and Express API through a same-origin proxy, so the browser never sees the API origin or a long-lived token. The API uses Prisma on PostgreSQL (Neon), zod validation, role guards, and Firebase push notifications.\n\nPrivacy is a contract. The API never returns a teacher's phone number until a contact request is accepted. It uses a response allowlist and a masking layer, and tests assert it per endpoint. Contact requests follow a small state machine: pending, then accepted or rejected. Creating one is idempotent, so a double tap never makes two requests.\n\nThe first version, in January 2026, was two Nuxt 3 and Vuetify apps. I rebuilt it as one Next.js 16 app, with AI-assisted development that I planned and reviewed. The migration is finished, and the old apps are archived in the repository.",
         architectureDiagram: `Web app (Next.js 16 App Router on Vercel)
         ├── /[locale]/public · client · teacher · admin
         └── Auth.js v5 · CASL · next-intl (ar RTL / en)
@@ -550,7 +550,7 @@ Flutter rider and driver apps · Firebase notifications`,
         title: "SiteSonar",
         subtitle: "A free bilingual website checker with AI-written report summaries",
         description:
-            "My own idea and build: a free website checker, in Arabic and English, that audits speed, security, exposed secrets, Google visibility, and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
+            "My own idea and build: a free website checker in Arabic and English. It audits speed, security, exposed secrets, Google visibility, and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
         tags: ["Next.js 16", "TypeScript", "Prisma", "Neon PostgreSQL", "Ollama", "Vitest", "Caddy"],
         heroImage: "/projects/sitesonar/home.png",
         screenshots: [
@@ -558,8 +558,20 @@ Flutter rider and driver apps · Firebase notifications`,
                 src: "/projects/sitesonar/home.png",
                 alt: "SiteSonar home page: enter a site address and get a free check in one minute",
             },
+            {
+                src: "/projects/sitesonar/sample-top.png",
+                alt: "The built-in sample report for example-shop.com: 18 problems grouped as urgent, important, and improve, with a radar of the eight audit areas",
+            },
+            {
+                src: "/projects/sitesonar/sample-speed.png",
+                alt: "The speed section of the sample report: four problems, each with a measured value, a plain explanation, and a target",
+            },
+            {
+                src: "/projects/sitesonar/sample-ar.png",
+                alt: "The same sample report in Arabic, fully mirrored for right-to-left reading",
+            },
         ],
-        screenshotNote: "Screenshot of the public site at check.webdivs.com.",
+        screenshotNote: "Screenshots of the public site at check.webdivs.com. The report shown is the built-in sample for a made-up site, not a real scan.",
         role: "Founder & Full-Stack Engineer (Own product)",
         team: "Designed and built alone.",
         summary:
@@ -569,7 +581,7 @@ Flutter rider and driver apps · Firebase notifications`,
         problem:
             "Small business owners rarely know whether their site is slow, insecure, leaking secrets, invisible to Google, or running a framework that no longer gets security updates. Most checkers are English-only and written for developers. SiteSonar gives a bilingual report that a site owner can read and act on.",
         architecture:
-            "A Next.js 16 app in TypeScript with Prisma on Neon PostgreSQL. A scan runs eight audit areas: speed, security, exposed data, Google visibility, Arabic support, page quality, server setup, and framework updates, where Vue, Nuxt, and React versions are compared with the official end-of-support dates.\n\nThe fetcher only reaches public sites and is built to resist SSRF: private addresses and internal names are refused, DNS is checked again at connect time, redirects are followed manually and re-checked, and size, time, and request rate are capped. Reports are bilingual, with share links and badges. Summaries and an assistant are written by a self-hosted LLM (Ollama) that runs on my own server, so no site content goes to a third-party AI service. A GitHub-login admin area manages scans, and Caddy fronts the app on my own Linux VPS.",
+            "A Next.js 16 app in TypeScript with Prisma on Neon PostgreSQL. A scan runs eight audit areas: speed, security, exposed data, Google visibility, Arabic support, page quality, server setup, and framework updates. The updates check compares Vue, Nuxt, and React versions with the official end-of-support dates.\n\nThe fetcher only reaches public sites and is built to resist SSRF. Private addresses and internal names are refused, and DNS is checked again at connect time. Redirects are followed manually and re-checked. Size, time, and request rate are capped.\n\nReports are bilingual, with share links and badges. Summaries and an assistant come from a self-hosted LLM (Ollama) on my own server, so no site content goes to a third-party AI service. A GitHub-login admin area manages scans. Caddy fronts the app on my own Linux VPS.",
         architectureDiagram: `Visitor ── enters a public site address
         │
         ▼
@@ -643,7 +655,7 @@ Prisma on Neon PostgreSQL`,
         title: "Fleet Billing (lite)",
         subtitle: "Open-source school-bus subscription app",
         description:
-            "An independent open-source demo, not Schoolz's billing system: operators manage buses and trips and see revenue and seat utilization, and parents pick a plan, pay through Stripe Checkout, and see their subscription become active once the webhook confirms the payment. Next.js 16, NestJS, Prisma on Supabase with row-level security, Playwright, and Docker. Arabic and English with full right-to-left support. All data is synthetic and Stripe runs in test mode.",
+            "An independent open-source demo, not Schoolz's billing system. Operators manage buses and trips and see revenue and seat utilization. Parents pick a plan, pay through Stripe Checkout, and see the subscription become active once the webhook confirms the payment. Next.js 16, NestJS, Prisma on Supabase with row-level security, Playwright, and Docker. Arabic and English with full right-to-left support. All data is synthetic and Stripe runs in test mode.",
         tags: ["Next.js 16", "NestJS", "Prisma", "Supabase RLS", "Stripe", "Vitest", "Playwright", "Arabic/English"],
         heroImage: "/projects/fleet-billing/operator-dashboard.png",
         screenshots: [
@@ -664,13 +676,13 @@ Prisma on Neon PostgreSQL`,
                 alt: "Fleet Billing login page with Operator and Parent demo buttons",
             },
         ],
-        role: "Full-Stack Engineer (Open source project)",
+        role: "Full-Stack Engineer (Open-source project)",
         featured: false,
         order: 5,
         problem:
-            "A school-bus operator needs to manage buses and trips, see revenue and seat utilization, and collect subscription payments from parents without handling card data. Parents need to pick a plan for one or more children, pay online, and see when their subscription is active.\n\nThis is a portfolio project: the data is generated by a seed script, Stripe runs in test mode, and the demo signs in with one click as Operator or Parent (test card 4242 4242 4242 4242).",
+            "A school-bus operator needs to manage buses and trips, see revenue and seat utilization, and collect subscription payments from parents without handling card data. Parents need to pick a plan for one or more children, pay online, and see when the subscription is active.\n\nThis is a demo. A seed script generates the data, Stripe runs in test mode, and the login signs in with one click as Operator or Parent (test card 4242 4242 4242 4242).",
         architecture:
-            "Two apps in a pnpm workspace. The web app is Next.js 16 App Router on Vercel: a proxy handles locale and session refresh, Server Components render the operator stats, tables, and the parent's subscriptions, a Server Action starts checkout, and client components cover the fleet editor, the plan picker with its price preview, and login. The API is NestJS 12 deployed as a Vercel function, with an auth guard that verifies Supabase access tokens against the project's JWKS, a roles guard, class-validator DTOs, and modules for buses, trips, children, subscriptions, stats, plans, and the Stripe webhook. Data lives in Supabase Postgres through Prisma 7, with Row Level Security on subscriptions.\n\nCheckout: the Server Action asks the API to check that the children belong to the caller, price the order, store a PENDING subscription, and create a Checkout Session with an idempotency key; the browser is redirected to Stripe. On checkout.session.completed the webhook verifies the signature against the raw body, checks that the charged amount and currency match, and marks the subscription ACTIVE for one month or one term, storing the event id in the same transaction so retries do nothing.",
+            "Two apps in a pnpm workspace. The web app is Next.js 16 App Router on Vercel. A proxy handles locale and session refresh. Server Components render the operator stats, tables, and the parent's subscriptions. A Server Action starts checkout. Client components cover the fleet editor, the plan picker with its price preview, and login.\n\nThe API is NestJS 12, deployed as a Vercel function. An auth guard verifies Supabase access tokens against the project's JWKS, and a roles guard checks the role. It uses class-validator DTOs and has modules for buses, trips, children, subscriptions, stats, plans, and the Stripe webhook. Data lives in Supabase Postgres through Prisma 7, with Row Level Security on subscriptions.\n\nCheckout works in two steps. First, the Server Action asks the API to check that the children belong to the caller, price the order, store a PENDING subscription, and create a Checkout Session with an idempotency key. The browser is then redirected to Stripe. On checkout.session.completed, the webhook verifies the signature against the raw body and checks that the charged amount and currency match. It then marks the subscription ACTIVE for one month or one term and stores the event id in the same transaction, so retries do nothing.",
         architectureDiagram: `Browser (client components: login · fleet editor · plan picker)
         │
         ▼
