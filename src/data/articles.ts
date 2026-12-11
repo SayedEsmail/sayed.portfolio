@@ -20,7 +20,7 @@ export const articles: Article[] = [
         excerpt: "Enterprise scale is about maintainability. Learn how we restructured modular Vue 3 architectures to support highly parallel team deployments and clean code patterns.",
         content: `### Scaling the Core: Vue 3 in Enterprise SaaS
 
-When scaling B2B SaaS platforms to serve thousands of corporate customers, the typical pitfalls aren't network load—they are codebase maintainability and team friction. A monolithic frontend structure leads to massive merge conflicts, sluggish build times, and high cognitive load.
+When scaling B2B SaaS platforms to serve many client organizations, the typical pitfalls aren't network load—they are codebase maintainability and team friction. A monolithic frontend structure leads to massive merge conflicts, sluggish build times, and high cognitive load.
 
 Here are the structural standards we established to scale our Vue 3 codebases:
 
@@ -81,7 +81,7 @@ We prohibited component direct state modification outside of dedicated actions. 
         slug: "lessons-from-multi-tenant-architecture",
         cover: "/covers/articles/lessons-from-multi-tenant-architecture.svg",
         title: "Lessons in Multi-Tenant Frontend Architecture",
-        subtitle: "How to handle dynamic dynamic branding, runtime custom SCSS themes, and role-based CASL permissions.",
+        subtitle: "How to handle dynamic branding, runtime custom SCSS themes, and role-based CASL permissions.",
         date: "May 12, 2026",
         readTime: "6 min read",
         excerpt: "Building client-specific experiences from a single codebase is a challenge. Discover our runtime dynamic theming and cookie-persisted CASL authorization patterns.",
@@ -151,10 +151,10 @@ Combined with HTTP-only session cookies on the backend, this configuration ensur
         subtitle: "Solving coordinate update bottlenecks, marker clustering, and UI viewport optimizations.",
         date: "May 05, 2026",
         readTime: "4 min read",
-        excerpt: "Rendering hundreds of moving vehicles in real-time can crash a browser. Here is how we optimized Leaflet rendering using viewport culling and coordinate debouncing.",
+        excerpt: "Rendering many moving vehicles in real time can overwhelm a browser. Here is how we optimized Leaflet rendering using viewport culling and coordinate debouncing.",
         content: `### Real-Time Fleet Tracking at Scale
 
-In fleet management platforms (like Routz), tracking hundreds of active vehicles in real-time requires continuous data syncing. When raw coordinate updates stream in via WebSockets at sub-second intervals, the naive approach of re-rendering map markers instantly will bring the browser's main thread to a complete crawl.
+In fleet management platforms (like Routz), tracking many active vehicles in real time requires continuous data syncing. When raw coordinate updates stream in via WebSockets at short intervals, the naive approach of re-rendering map markers instantly will bring the browser's main thread to a complete crawl.
 
 To achieve smooth 60fps movement, we implemented three coordinate-culling optimization techniques:
 
@@ -207,7 +207,7 @@ export function getDistanceMeters(lat1, lon1, lat2, lon2) {
 
 Instead of snapping the marker immediately to the new coordinate, we smooth the transitions using linear interpolation (lerp). This reduces visual jitter and creates a smooth moving effect even when WebSocket packets arrive asynchronously.
 
-Implementing these constraints reduced overall main-thread scripting overhead by **~70%**, enabling a highly performant real-time visualization dashboard.`
+Implementing these constraints reduced main-thread scripting overhead and kept the live map responsive.`
     }
 ];
 

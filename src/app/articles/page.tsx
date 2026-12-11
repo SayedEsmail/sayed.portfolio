@@ -8,8 +8,8 @@ import Glow from "@/components/Glow";
 import { wrap, bandBase, bandAlt, card, eyebrow } from "@/components/ui";
 
 export const metadata: Metadata = {
-    title: "Technical Writing & Core Guidelines",
-    description: "Read technical write-ups and architectural guidelines regarding real-time systems, multi-tenant B2B SaaS structure, and Vue 3 frontend performance optimization.",
+    title: "Technical Articles",
+    description: "Short write-ups from production work on Vue 3, multi-tenant SaaS, and real-time tracking.",
 };
 
 export default function ArticlesPage() {

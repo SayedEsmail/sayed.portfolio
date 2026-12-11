@@ -63,7 +63,7 @@ export default function Home() {
     const featuredFreelance = freelance.filter((w) => w.featured);
     const stats = [
         { n: "10+", t: t.stats.years },
-        { n: String(company.length), t: t.stats.companies },
+        { n: String(company.filter((w) => w.slug !== "earlier-agency-work").length), t: t.stats.companies },
         { n: "100+", t: t.stats.freelance },
         // +1 for the dev.to article linked in the articles section
         { n: String(articles.length + 1), t: t.stats.articles },

@@ -34,7 +34,7 @@ export default async function OpenGraphImage() {
                         Sayed Esmail
                     </div>
                     <div style={{ display: "flex", fontSize: 30, color: "#C9D0DC", lineHeight: 1.4, marginTop: 28 }}>
-                        Vue, React and Next.js products: live fleet tracking, multi-tenant SaaS, and Arabic/English interfaces built right-to-left first.
+                        Vue.js, React and Next.js. Multi-tenant and real-time SaaS, and Arabic/English interfaces.
                     </div>
                     <div style={{ display: "flex", gap: 12, marginTop: 36 }}>
                         {["Vue 3", "Nuxt 3", "React", "Next.js", "TypeScript", "Node.js"].map((t) => (

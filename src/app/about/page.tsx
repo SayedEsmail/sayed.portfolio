@@ -6,7 +6,7 @@ import ContactLinks from "@/components/ContactLinks";
 import Glow from "@/components/Glow";
 import { wrap, bandBase, bandAlt, card, panel, eyebrow, h1Cls, h2Cls, lead } from "@/components/ui";
 
-export const metadata: Metadata = { title: "About & Experience", description: "Sayed Esmail, Senior Frontend Engineer based in Cairo. More than ten years building Vue.js, React, Next.js, and SaaS products." };
+export const metadata: Metadata = { title: "About and Experience", description: "Sayed Esmail, Senior Frontend Engineer based in Cairo. More than ten years building Vue.js, React, Next.js, and SaaS products." };
 
 export default function AboutPage() {
     return <>
@@ -15,7 +15,7 @@ export default function AboutPage() {
             <div className={`${wrap} pt-[72px] pb-[72px] flex flex-col gap-6`}>
                 <p className={`m-0 ${eyebrow}`}>Cairo, Egypt / Working since 2015</p>
                 <h1 className={h1Cls}>Engineering interfaces.<br /><span className="text-brand-ink">Understanding products.</span></h1>
-                <p className={`${lead} max-w-[650px] text-[17px]`}>I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience and my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code and work comfortably across Node.js and Laravel backends. Based in Cairo (UTC+2), open to remote work and to relocating.</p>
+                <p className={`${lead} max-w-[650px] text-[17px]`}>I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience. I also run my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code, and work across Node.js and Laravel backends. I’m based in Cairo (UTC+2), open to remote work and to relocating.</p>
                 <DownloadLinks />
             </div>
         </header>
@@ -56,7 +56,7 @@ export default function AboutPage() {
         <section className={bandAlt} aria-labelledby="contact-heading">
             <div className={`${wrap} pt-[72px] pb-[72px] flex flex-col gap-3`}>
                 <h2 id="contact-heading" className={h2Cls}>Let’s work together.</h2>
-                <p className={lead}>Senior or lead frontend roles, product frontends that need an owner, and Arabic and English interfaces done right.</p>
+                <p className={lead}>Senior and lead frontend or full-stack roles, and Arabic and English interfaces.</p>
                 <a className="self-start font-bold text-brand-ink" href="mailto:5atab.work@gmail.com">5atab.work@gmail.com ↗</a>
                 <ContactLinks className="mt-4" />
             </div>

@@ -6,13 +6,13 @@ import Glow from "@/components/Glow";
 import { wrap, bandBase, bandAlt, card, eyebrow, h1Cls, h2Cls, lead } from "@/components/ui";
 
 export const metadata: Metadata = {
-    title: "Company & Freelance Projects",
-    description: "Explore Sayed Esmail’s company and freelance work: Routz, Untap, AutoTager, Botme, Yanfaa, Wellpal, FundSeer, Kadouscope, Movex, and his own projects Zads and Fleet Billing.",
+    title: "Projects and Case Studies",
+    description: "Company work (Schoolz / Routz, Untap, AutoTager, Botme), own products (Zads, SiteSonar, Fleet Billing), and client projects, with case studies.",
 };
 
 const sections = [
-    { id: "company", label: "01 / Company work", title: "Products built with teams.", description: "Frontend engineering, product delivery, and technical leadership across SaaS, logistics, commerce, and automation.", band: bandAlt },
-    { id: "freelance", label: "02 / Freelance projects", title: "Focused work. Lasting improvements.", description: "UI redesigns, storefronts, dashboards, and API integrations across independent products and client engagements.", band: bandBase },
+    { id: "company", label: "01 / Company work", title: "Products built with teams.", description: "Engineering and team leadership on SaaS, school transport, a car marketplace, and a chatbot platform.", band: bandAlt },
+    { id: "freelance", label: "02 / Freelance projects", title: "Own products and client work.", description: "My own products, and client redesigns, storefronts, dashboards, and API integrations.", band: bandBase },
 ] as const;
 
 export default function ProjectsPage() {

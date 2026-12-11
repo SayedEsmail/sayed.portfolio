@@ -11,7 +11,7 @@ export const ui = {
             pill: "Open to senior and lead roles, and selected freelance projects",
             kicker: "Senior Frontend & Full-Stack Engineer. I build web products end to end.",
             h1: ["I’m ", "Sayed", ", I build web products that ", "work"],
-            sub: "I build multi-tenant and real-time SaaS: live trip tracking and in-app chat for school transport at Schoolz, a platform serving 120+ organizations from one codebase at Untap, and my own tutoring marketplace, Zads. Vue.js since 2018, as my main stack since 2022, with React, TypeScript and Next.js, and Arabic and English interfaces built right-to-left first. I work with teams in Egypt, the Gulf, and Europe.",
+            sub: "I build multi-tenant and real-time SaaS. At Schoolz: live trip tracking and in-app chat for school transport. At Untap: one platform serving 120+ organizations from one codebase. Plus Zads, my own tutoring marketplace. Vue.js since 2018, as my main stack since 2022, with React, TypeScript and Next.js, and Arabic and English interfaces built right-to-left first. I work with teams in Egypt, the Gulf, and Europe.",
             seeWork: "See my work", talk: "Talk to me", photoAlt: "Sayed Esmail",
         },
         marqueeLabel: "Skills",
@@ -20,17 +20,17 @@ export const ui = {
             title: "What I Focus On",
             subtitle: "Four things I have done in production, with the product each one comes from.",
             cards: [
-                { title: "Multi-tenant SaaS architecture", description: "At Untap, one Vue codebase serves the admin, customer, and public experiences with per-client theming, roles, and runtime configuration, so the platform serves 120+ organizations from the same build." },
-                { title: "Real-time systems", description: "At Schoolz, live trip tracking and in-app chat run across a Node.js Socket.IO service, a Laravel API, a Vue dashboard, and Flutter apps, which I built across backend, web, and mobile." },
+                { title: "Multi-tenant SaaS architecture", description: "At Untap, one Vue codebase serves the super-admin, the client dashboard, and each client's portal, with per-client theming and roles. It serves 120+ organizations." },
+                { title: "Real-time systems", description: "At Schoolz, live trip tracking and in-app chat run across a Node.js Socket.IO service, a Laravel API, a Vue dashboard, and Flutter apps. I built them across backend, web, and mobile." },
                 { title: "Frontend performance", description: "At Untap I virtualized the submissions table, the heaviest screen, and cut the CI build from 7 to about 3.5 minutes." },
-                { title: "Arabic and English products", description: "Every product I ship works right-to-left and left-to-right from the same code: shared components at Routz, next-intl routing on Zads and Fleet Billing, Arabic typography done properly." },
+                { title: "Arabic and English products", description: "Every product I ship works right-to-left and left-to-right from the same code: shared components at Schoolz, next-intl routing on Zads and Fleet Billing, and careful Arabic typography." },
             ],
         },
         work: {
             title: "Selected work",
             companyEyebrow: "01 / Company work", companyTitle: "Built as part of a team.",
             companyText: "Schoolz / Routz, Untap, AutoTager, Botme, and earlier experience.",
-            freelanceEyebrow: "02 / Freelance projects", freelanceTitle: "Delivered for clients.",
+            freelanceEyebrow: "02 / Freelance projects", freelanceTitle: "Own products and client work.",
             freelanceText: "Zads, SiteSonar, Fleet Billing, Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex. Products, redesigns, storefronts, and dashboards.",
             companyLink: "Explore company projects →", freelanceLink: "Explore freelance projects →",
             caseStudy: "Read case study", visit: "Visit website", companyTag: "Company work", freelanceTag: "Freelance",
@@ -54,14 +54,14 @@ export const ui = {
             eyebrow: "Cairo, Egypt / Working since 2015",
             title: "About & Experience",
             tagline: "Engineering interfaces. Understanding products.",
-            bio: "I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience and my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code and work comfortably across Node.js and Laravel backends. Based in Cairo (UTC+2), open to remote work and to relocating.",
+            bio: "I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience. I also run my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code, and work across Node.js and Laravel backends. I’m based in Cairo (UTC+2), open to remote work and to relocating.",
             indepEyebrow: "Alongside company work", indepTitle: "Independent projects",
             indepText: "I’m the founder and full-stack engineer behind Zads, a live tutoring marketplace I built alongside employment. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.",
             indepLink: "Explore freelance work →",
             eduEyebrow: "Background", eduTitle: "Education & languages",
             edu: ["Bachelor of Arts, Philosophy", "Damanhour University · 2009–2013"],
             langs: ["Arabic — Native", "English — Full professional proficiency"],
-            contactTitle: "Let’s work together.", contactText: "Senior or lead frontend roles, product frontends that need an owner, and Arabic and English interfaces done right.",
+            contactTitle: "Let’s work together.", contactText: "Senior and lead frontend or full-stack roles, and Arabic and English interfaces.",
             cv: "Download CV", pdf: "Download portfolio PDF", more: "About & experience page →",
         },
         footer: { whatsapp: "WhatsApp", instagram: "Instagram", mail: "Email", linkedin: "LinkedIn", name: "Sayed Esmail, 2026" },
@@ -76,7 +76,7 @@ export const ui = {
             pill: "متاح لأدوار أول وقيادة فرق، ولمشاريع حرة مختارة",
             kicker: "مهندس واجهات أمامية ومتكامل أول · القاهرة، مصر",
             h1: ["أنا ", "سيد", "، أبني منتجات ويب ", "تعمل"],
-            sub: "أبني منصات SaaS متعددة العملاء وفورية: تتبع مباشر للرحلات ودردشة داخل التطبيق للنقل المدرسي في Schoolz، ومنصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة في Untap، وسوق دروس خصوصية خاص بي اسمه Zads. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022، مع React وTypeScript وNext.js، وأبني الواجهات بالعربية والإنجليزية من اليمين إلى اليسار أولاً. أعمل مع فرق في مصر والخليج وأوروبا.",
+            sub: "أبني منصات SaaS متعددة العملاء وفورية. في Schoolz: تتبع مباشر للرحلات ودردشة داخل التطبيق للنقل المدرسي. في Untap: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة. وZads: سوق دروس خصوصية خاص بي. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022، مع React وTypeScript وNext.js. وأبني الواجهات بالعربية والإنجليزية من اليمين إلى اليسار أولاً. أعمل مع فرق في مصر والخليج وأوروبا.",
             seeWork: "شاهد أعمالي", talk: "تحدث معي", photoAlt: "سيد إسماعيل",
         },
         marqueeLabel: "المهارات",
@@ -85,17 +85,17 @@ export const ui = {
             title: "ما الذي أركز عليه",
             subtitle: "أربعة أشياء نفذتها في منتجات حقيقية، مع اسم المنتج الذي جاء منه كل واحد منها.",
             cards: [
-                { title: "معمارية SaaS متعددة العملاء", description: "في Untap، قاعدة شيفرة Vue واحدة تخدم الإدارة والعملاء والموقع العام، مع سمة وصلاحيات وإعدادات لكل عميل، فتخدم المنصة أكثر من 120 مؤسسة من البناء نفسه." },
-                { title: "الأنظمة الفورية", description: "في Schoolz، يعمل تتبع الرحلات المباشر والدردشة داخل التطبيق عبر خدمة Node.js Socket.IO وواجهة Laravel ولوحة Vue وتطبيقات Flutter، وقد بنيتها عبر الخلفية والويب والجوال." },
+                { title: "معمارية SaaS متعددة العملاء", description: "في Untap، قاعدة شيفرة Vue واحدة تخدم الإدارة العليا ولوحة العميل وبوابة كل عميل، مع سمة وصلاحيات لكل عميل. وهي تخدم أكثر من 120 مؤسسة." },
+                { title: "الأنظمة الفورية", description: "في Schoolz، يعمل تتبع الرحلات المباشر والدردشة داخل التطبيق عبر خدمة Node.js Socket.IO وواجهة Laravel ولوحة Vue وتطبيقات Flutter. بنيتها عبر الخلفية والويب والجوال." },
                 { title: "أداء الواجهات", description: "في Untap جعلت جدول المشاركات، وهو أثقل شاشة، يعرض الصفوف الظاهرة فقط، وخفضت زمن بناء CI من 7 دقائق إلى نحو 3.5 دقيقة." },
-                { title: "منتجات بالعربية والإنجليزية", description: "كل منتج أسلّمه يعمل من اليمين إلى اليسار ومن اليسار إلى اليمين من الشيفرة نفسها: مكونات مشتركة في Routz، وتوجيه next-intl في Zads وFleet Billing، وخطوط عربية مضبوطة." },
+                { title: "منتجات بالعربية والإنجليزية", description: "كل منتج أبنيه يعمل من اليمين إلى اليسار ومن اليسار إلى اليمين بالشيفرة نفسها: مكونات مشتركة في Schoolz، وتوجيه next-intl في Zads وFleet Billing، وخطوط عربية مضبوطة." },
             ],
         },
         work: {
             title: "أعمال مختارة",
             companyEyebrow: "01 / أعمال الشركات", companyTitle: "بُنيت ضمن فريق.",
             companyText: "Schoolz / Routz وUntap وAutoTager وBotme، وخبرة سابقة.",
-            freelanceEyebrow: "02 / مشاريع العمل الحر", freelanceTitle: "سُلّمت للعملاء.",
+            freelanceEyebrow: "02 / مشاريع العمل الحر", freelanceTitle: "منتجات خاصة وأعمال للعملاء.",
             freelanceText: "Zads وSiteSonar وFleet Billing وYanfaa وWellpal وFundSeer وKadouscope وMovex. منتجات وإعادة تصميم ومتاجر ولوحات تحكم.",
             companyLink: "استعرض مشاريع الشركات ←", freelanceLink: "استعرض مشاريع العمل الحر ←",
             caseStudy: "اقرأ دراسة الحالة", visit: "زيارة الموقع", companyTag: "أعمال الشركات", freelanceTag: "عمل حر",
@@ -119,14 +119,14 @@ export const ui = {
             eyebrow: "القاهرة، مصر / أعمل منذ 2015",
             title: "نبذة والخبرة",
             tagline: "أهندس الواجهات. وأفهم المنتجات.",
-            bio: "أنا سيد إسماعيل، مهندس واجهات أمامية أول بخبرة تزيد على 10 سنوات في تطوير الويب. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022 (Vue 3)، مع خبرة تجارية في React وTypeScript وRedux ومنتجات حية خاصة بي على Next.js 16. أبني منصات SaaS متعددة العملاء وفورية: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة (Untap)، وتتبع مباشر للرحلات ودردشة داخل التطبيق لـ 360 مدرسة (Schoolz)، وسوقاً ثنائي اللغة بالعربية والإنجليزية بنيته وحدي (Zads). أقود فرقاً صغيرة وأراجع الشيفرة وأعمل بارتياح مع خلفيات Node.js وLaravel. مقيم في القاهرة (UTC+2)، ومتاح للعمل عن بُعد وللانتقال إلى بلد آخر.",
+            bio: "أنا سيد إسماعيل، مهندس واجهات أمامية أول بخبرة تزيد على 10 سنوات في تطوير الويب. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022 (Vue 3)، مع خبرة تجارية في React وTypeScript وRedux. ولدي منتجات حية خاصة بي على Next.js 16. أبني منصات SaaS متعددة العملاء وفورية: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة (Untap)، وتتبع مباشر للرحلات ودردشة داخل التطبيق لـ 360 مدرسة (Schoolz)، وسوق ثنائي اللغة بنيته وحدي (Zads). أقود فرقاً صغيرة وأراجع الشيفرة، وأعمل مع خلفيات Node.js وLaravel. مقيم في القاهرة (UTC+2)، ومتاح للعمل عن بُعد وللانتقال إلى بلد آخر.",
             indepEyebrow: "إلى جانب العمل في الشركات", indepTitle: "مشاريع مستقلة",
             indepText: "أنا مؤسس Zads والمهندس المسؤول عنه، وهو سوق دروس خصوصية حي بنيته إلى جانب عملي الوظيفي. استعرض Zads وSiteSonar وFleet Billing، وهو تطبيق اشتراكات لحافلات المدارس، إلى جانب Yanfaa وWellpal وFundSeer وKadouscope وMovex في أعمالي الحرة.",
             indepLink: "استعرض أعمال العمل الحر ←",
             eduEyebrow: "الخلفية", eduTitle: "التعليم واللغات",
             edu: ["بكالوريوس آداب، فلسفة", "جامعة دمنهور · 2009–2013"],
             langs: ["العربية — لغة أم", "الإنجليزية — إجادة مهنية كاملة"],
-            contactTitle: "لنعمل معاً.", contactText: "أدوار أول أو قيادة فرق واجهات، وواجهات منتجات تحتاج مسؤولاً عنها، وواجهات عربية وإنجليزية مضبوطة.",
+            contactTitle: "لنعمل معاً.", contactText: "أدوار أول وقيادة في الواجهات أو التطوير المتكامل، وواجهات بالعربية والإنجليزية",
             cv: "تحميل السيرة الذاتية", pdf: "تحميل Portfolio PDF", more: "صفحة النبذة والخبرة ←",
         },
         footer: { whatsapp: "واتساب", instagram: "إنستغرام", mail: "بريد إلكتروني", linkedin: "لينكدإن", name: "سيد إسماعيل، 2026" },
@@ -135,7 +135,8 @@ export const ui = {
 
 export interface WorkAr { description: string; role?: string; period?: string; employer?: string; contributions?: string[] }
 
-const personal = "مشروع شخصي";
+const personal = "منتج خاص بي";
+const openSource = "مشروع مفتوح المصدر";
 const client = "مشروع لعميل (عمل حر)";
 
 export const workAr: Record<string, WorkAr> = {
@@ -207,7 +208,7 @@ export const workAr: Record<string, WorkAr> = {
         ],
     },
     "fleet-billing": {
-        employer: personal, period: "2026", role: "مهندس Full-Stack",
+        employer: openSource, period: "2026", role: "مهندس Full-Stack",
         description: "اشتراكات وفوترة لمشغّل حافلات مدرسية: يدير المشغّلون الحافلات والرحلات ويرون الإيرادات وإشغال المقاعد، ويختار أولياء الأمور خطة ويدفعون عبر Stripe Checkout. مشروع ضمن الأعمال مع بيانات تجريبية وStripe في وضع الاختبار، والشيفرة علنية على GitHub.",
         contributions: [
             "بنيت تطبيق الويب على Next.js 16 App Router: مكونات خادم للإحصاءات والجداول والاشتراكات، وإجراء خادم للدفع، ومكونات عميل لمحرر الأسطول واختيار الخطة، بالعربية والإنجليزية مع RTL عبر next-intl.",
@@ -222,7 +223,7 @@ export const workAr: Record<string, WorkAr> = {
         description: "إعادة تصميم كاملة لموقع Yanfaa نفذتها بـ HTML وCSS متجاوبين.",
         contributions: [
             "أعدت تصميم الواجهة عبر الموقع ونفذتها كتخطيطات HTML وCSS متجاوبة للحاسوب والجوال.",
-            "أبقيت أداء الواجهة ضمن نطاق العمل طوال إعادة التصميم، لا كفكرة لاحقة.",
+            "أبقيت أداء الواجهة ضمن نطاق العمل طوال إعادة التصميم.",
         ],
     },
     wellpal: {
@@ -273,7 +274,7 @@ export const articlesAr: Record<string, { title: string; excerpt: string; date: 
     },
     "realtime-tracking-optimization": {
         title: "تحسين WebSocket الفوري لأنظمة الأساطيل",
-        excerpt: "عرض مئات المركبات المتحركة فورياً قد يعطل المتصفح. إليك كيف حسّنا عرض Leaflet باستخدام استبعاد ما خارج الإطار وتأخير تحديث الإحداثيات.",
+        excerpt: "عرض عدد كبير من المركبات المتحركة فورياً قد يرهق المتصفح. إليك كيف حسّنا عرض Leaflet باستخدام استبعاد ما خارج الإطار وتأخير تحديث الإحداثيات.",
         date: "05 مايو 2026",
     },
 };

@@ -27,14 +27,14 @@ export const metadata: Metadata = {
         template: "%s | Sayed Esmail",
         default: "Sayed Esmail | Senior Frontend / Full-Stack Engineer, Cairo",
     },
-    description: "Senior Frontend / Full-Stack Engineer in Cairo. Vue, React, and Next.js products: live fleet tracking at Routz, multi-tenant SaaS at Untap, and Arabic/English interfaces built right-to-left first.",
+    description: "Senior Frontend / Full-Stack Engineer in Cairo with 10+ years in web development. Vue.js, React and Next.js, multi-tenant and real-time SaaS, and Arabic/English interfaces.",
     keywords: ["Senior Frontend Engineer", "Vue 3 Developer", "Next.js Portfolio", "Vuetify 3", "React Developer", "Cairo", "Software Architecture"],
     authors: [{ name: "Sayed Esmail" }],
     metadataBase: new URL("https://sayedesmail.com"),
     alternates: { canonical: "/" },
     openGraph: {
         title: "Sayed Esmail | Senior Frontend / Full-Stack Engineer, Cairo",
-        description: "Vue, React, and Next.js products: live fleet tracking at Routz, multi-tenant SaaS at Untap, and Arabic/English interfaces built right-to-left first.",
+        description: "Vue.js, React and Next.js. Multi-tenant and real-time SaaS, and Arabic/English interfaces. 10+ years in web development.",
         url: "https://sayedesmail.com",
         type: "website",
         locale: "en_US",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     twitter: {
         card: "summary_large_image",
         title: "Sayed Esmail | Senior Frontend / Full-Stack Engineer, Cairo",
-        description: "Vue, React, and Next.js products: live fleet tracking, multi-tenant SaaS, Arabic/English interfaces.",
+        description: "Vue.js, React and Next.js. Multi-tenant and real-time SaaS, and Arabic/English interfaces.",
     },
     robots: {
         index: true,

@@ -134,7 +134,7 @@ export const work: WorkItem[] = [
         featured: true,
         title: "Zads",
         category: "freelance",
-        employer: "Personal project",
+        employer: "Own product",
         period: "Jan 2026–Present",
         role: "Founder & Full-Stack Engineer",
         description:
@@ -157,7 +157,7 @@ export const work: WorkItem[] = [
         slug: "sitesonar",
         title: "SiteSonar",
         category: "freelance",
-        employer: "Personal project",
+        employer: "Own product",
         role: "Founder & Full-Stack Engineer",
         description:
             "My own idea and build: a free bilingual website checker that audits speed, security, exposed secrets, Google visibility and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
@@ -175,7 +175,7 @@ export const work: WorkItem[] = [
         featured: true,
         title: "Fleet Billing (lite)",
         category: "freelance",
-        employer: "Personal project",
+        employer: "Open-source project",
         period: "2026",
         role: "Full-Stack Engineer",
         description:
@@ -206,7 +206,7 @@ export const work: WorkItem[] = [
             "A full redesign of the Yanfaa website, which I implemented as responsive HTML and CSS.",
         contributions: [
             "Redesigned the interface across the site and implemented it as responsive HTML and CSS layouts for desktop and mobile.",
-            "Kept frontend performance in scope throughout the redesign, not as an afterthought.",
+            "Kept frontend performance in scope throughout the redesign.",
         ],
         tags: ["HTML", "CSS", "Responsive design", "Performance"],
         image: {
