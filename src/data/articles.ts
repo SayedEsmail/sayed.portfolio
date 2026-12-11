@@ -151,12 +151,12 @@ Combined with HTTP-only session cookies on the backend, this configuration ensur
         subtitle: "Solving coordinate update bottlenecks, marker clustering, and UI viewport optimizations.",
         date: "May 05, 2026",
         readTime: "4 min read",
-        excerpt: "Rendering many moving vehicles in real time can overwhelm a browser. Here is how we optimized Leaflet rendering using viewport culling and coordinate debouncing.",
+        excerpt: "Rendering many moving vehicles in real time can overwhelm a browser. Here is how we optimized Google Maps marker rendering using viewport culling and coordinate debouncing.",
         content: `### Real-Time Fleet Tracking at Scale
 
 In fleet management platforms (like Routz), tracking many active vehicles in real time requires continuous data syncing. When raw coordinate updates stream in via WebSockets at short intervals, the naive approach of re-rendering map markers instantly will bring the browser's main thread to a complete crawl.
 
-To achieve smooth 60fps movement, we implemented three coordinate-culling optimization techniques:
+To keep movement smooth, we used three coordinate-culling optimization techniques:
 
 #### 1. Viewport Culling (Marker Pruning)
 
@@ -168,7 +168,7 @@ export function updateVisibleMarkers(map, vehiclesData) {
     const bounds = map.getBounds();
     
     vehiclesData.forEach(vehicle => {
-        const position = [vehicle.lat, vehicle.lng];
+        const position = { lat: vehicle.lat, lng: vehicle.lng };
         
         if (bounds.contains(position)) {
             // Render or update marker coordinates
