@@ -203,14 +203,14 @@ export const work: WorkItem[] = [
         employer: "Freelance client project",
         role: "Frontend Developer",
         description:
-            "A full redesign of the Yanfaa website, which I implemented as responsive HTML and CSS.",
+            "A full redesign of the Yanfaa website, an Arabic online learning platform, which I implemented as responsive HTML and CSS.",
         contributions: [
             "Redesigned the interface across the site and implemented it as responsive HTML and CSS layouts for desktop and mobile.",
             "Kept frontend performance in scope throughout the redesign.",
         ],
         tags: ["HTML", "CSS", "Responsive design", "Performance"],
         image: {
-            src: "/covers/yanfaa.svg",
+            src: "/projects/yanfaa/home.jpg",
             alt: "Current Yanfaa public website homepage in Arabic",
         },
         imageCaption:
@@ -224,14 +224,14 @@ export const work: WorkItem[] = [
         employer: "Freelance client project",
         role: "Frontend Developer",
         description:
-            "A custom storefront on the Sylius commerce platform, shaped around the customer's shopping journey.",
+            "A custom storefront on the Sylius commerce platform for WellPal, a health and wellness store, shaped around the customer's shopping journey.",
         contributions: [
             "Built the custom storefront frontend on Sylius.",
             "Shaped the storefront interface from UX research and the client's business goals.",
         ],
         tags: ["Sylius", "E-commerce", "Storefront UX"],
         image: {
-            src: "/covers/wellpal.svg",
+            src: "/projects/wellpal/home.jpg",
             alt: "Current WellPal Web SA storefront homepage",
         },
         imageCaption:

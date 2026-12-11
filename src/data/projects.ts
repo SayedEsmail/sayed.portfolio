@@ -58,39 +58,19 @@ export const projects: Project[] = [
         description:
             "Schoolz's cloud platform for school and corporate transport, serving 360 schools and 3,800+ riders: trips, routes, live vehicle tracking, subscriptions, and operator-to-driver-to-passenger communication. I lead a small engineering team and built live trip tracking, in-app chat and the operations-management module across backend, web and mobile.",
         tags: ["Vue 3", "Laravel", "Node.js Socket.IO", "Flutter", "GPS tracking", "In-app chat", "CASL", "Arabic/English"],
-        heroImage: "/projects/routz/dashboard-overview.jpg",
+        heroImage: "/projects/routz/dashboard-blurred.jpg",
         screenshots: [
             {
-                src: "/projects/routz/dashboard-overview.jpg",
-                alt: "Operator dashboard: today's trips, passengers, subscriptions and invoices, a priority queue, and the live map",
+                src: "/projects/routz/dashboard-blurred.jpg",
+                alt: "Routz control-room dashboard: totals for trips, riders, subscriptions and invoices, a priority queue, and the live map",
             },
             {
-                src: "/projects/routz/live-tracking.jpg",
-                alt: "Live tracking: active trips list with the socket status, filters by school, government and direction, and the vehicle map",
+                src: "/projects/routz/operations-blurred.jpg",
+                alt: "Operations management: trips with their status and schedule, in a table with the names, captains and plates blurred",
             },
             {
-                src: "/projects/routz/manage-operations.jpg",
-                alt: "Manage operations: daily trips with captain, vehicle, status and schedule, plus unassigned passengers and requests queues",
-            },
-            {
-                src: "/projects/routz/subscriptions.jpg",
-                alt: "Subscriptions: package, billing period, amount, approval status and end date per family",
-            },
-            {
-                src: "/projects/routz/payment-methods.jpg",
-                alt: "Payment methods: offline methods that require approval next to online gateways for cards, wallets and installments",
-            },
-            {
-                src: "/projects/routz/pay-link-settings.jpg",
-                alt: "Pay link settings: each operator gets a public pay portal URL and can require a verification code",
-            },
-            {
-                src: "/projects/routz/pay-portal.jpg",
-                alt: "The public pay portal where a parent opens their balance with a phone number and pays online",
-            },
-            {
-                src: "/projects/routz/dashboard-arabic.jpg",
-                alt: "The same dashboard in Arabic, fully mirrored for right-to-left reading",
+                src: "/projects/routz/subscriptions-blurred.jpg",
+                alt: "Subscriptions: package, billing period, status and end date per subscription, with parents, children and amounts blurred",
             },
             {
                 src: "/projects/routz/mobile-apps.png",
@@ -98,7 +78,7 @@ export const projects: Project[] = [
             },
         ],
         screenshotNote:
-            "Dashboard screens are from the production operator app of a live tenant, captured in November 2026 outside school hours. Parent, child and driver names and plate numbers are pixelated. The mobile screens are from the public site at routz.me.",
+            "Dashboard screens are from the production super-admin app, captured in December 2026. Names, captains, plates, parents, children and amounts are blurred. The mobile screens are from the public site at routz.me.",
         role: "Senior Full-Stack Engineer at Schoolz",
         period: "Jan 2025 – present",
         team: "I lead a small engineering team alongside hands-on full-stack work; involved from day one in planning the product and choosing its stack. Part-time consulting alongside Untap until Apr 2026, full-time since May 2026.",
@@ -234,8 +214,8 @@ Flutter rider and driver apps · Firebase notifications`,
                 alt: "Platform overview for one client: users, participants, programs, submissions, and traffic sources",
             },
             {
-                src: "/projects/untap/form-builder.png",
-                alt: "The customized SurveyJS submission-form builder inside a program round, from the production admin",
+                src: "/projects/untap/form-builder-designer.jpg",
+                alt: "The SurveyJS submission-form designer inside a program round, with the question toolbox, the preview, logic and translation tabs, and the AI Assistant button",
             },
             {
                 src: "/projects/untap/tour-site-builder.png",
@@ -271,7 +251,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
         ],
         screenshotNote:
-            "The form builder screenshot is from the production admin. The other screens are from Untap's public product tour at untap.tech and show sample data.",
+            "The form builder screenshot is from Untap's development environment. The other screens are from Untap's public product tour at untap.tech and show sample data.",
         role: "Senior Frontend Engineer & Team Lead at Untap",
         period: "Dec 2022 – Apr 2026",
         team:
@@ -281,7 +261,7 @@ Flutter rider and driver apps · Firebase notifications`,
         featured: true,
         order: 2,
         problem:
-            "An innovation office, a hackathon organizer, and a national award run very different programs. All of them need the same building blocks: a branded portal, a submission form, rounds of evaluation with judges, and reporting. Untap had to serve 120+ organizations from one product, each with its own theme, roles, domain, and configuration.\n\nOn the frontend that meant one codebase for three experiences and builders that program teams could use without developers. It also meant screens that stayed fast as the data grew.",
+            "An innovation office, a hackathon organizer, and a photography award such as Environmental Photographer of the Year (a CIWEM case study published on untap.tech) run very different programs. All of them need the same building blocks: a branded portal, a submission form, rounds of evaluation with judges, and reporting. Untap had to serve 120+ organizations from one product, each with its own theme, roles, domain, and configuration.\n\nOn the frontend that meant one codebase for three experiences and builders that program teams could use without developers. It also meant screens that stayed fast as the data grew.",
         architecture:
             "One Vue 3 codebase (JavaScript) serves the super-admin, the client dashboard, and each client's portal on its own domain. At boot the app reads the domain and routes into the right experience. Each tenant loads its own theme, permission roles, and runtime configuration, so 120+ organizations run from the same build.\n\nProgram teams set up their programs with two builders that I customized heavily. The form builder on SurveyJS handles submission and judging forms. The page builder on GrapesJS cut landing pages from days of coding to hours. With the backend team I added AI features on top: forms and pages generated or edited from a prompt, and criteria-based screening of submissions before manual judging. I also built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events, and Stripe for paid submissions.\n\nSearch and link previews needed per-client meta and Open Graph data, which a client-rendered Vue app cannot serve. The requirement arrived midway through the project. The options were to rebuild the portal in Next.js or to add a server-side layer. I proposed the second and wrote the Node.js service myself. It renders each platform's and program's meta and Open Graph data into the Vue pages on request.\n\nFor performance I virtualized the submissions table, the heaviest screen, with settings for on-demand columns and lighter API payloads agreed with the backend. I also cut the CI build from 7 to about 3.5 minutes. For the external ISO 27001:2022 audit I fixed 10+ frontend findings. Auth tokens moved from localStorage to HTTP-only cookies, and outdated or untrusted packages were updated or replaced.",
         architectureDiagram: `One Vue 3 codebase (JavaScript), routed by domain at boot
@@ -557,6 +537,10 @@ Flutter rider and driver apps · Firebase notifications`,
             {
                 src: "/projects/sitesonar/home.png",
                 alt: "SiteSonar home page: enter a site address and get a free check in one minute",
+            },
+            {
+                src: "/projects/sitesonar/home-ar.png",
+                alt: "The Arabic home page of SiteSonar, mirrored for right-to-left reading",
             },
             {
                 src: "/projects/sitesonar/sample-top.png",

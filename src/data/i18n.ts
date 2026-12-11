@@ -11,7 +11,7 @@ export const ui = {
             pill: "Open to senior and lead roles, and selected freelance projects",
             kicker: "Senior Frontend & Full-Stack Engineer. I build web products end to end.",
             h1: ["I’m ", "Sayed", ", I build web products that ", "work"],
-            sub: "I build multi-tenant and real-time SaaS. At Schoolz: live trip tracking and in-app chat for school transport. At Untap: one platform serving 120+ organizations from one codebase. Plus Zads, my own tutoring marketplace. Vue.js since 2018, as my main stack since 2022, with React, TypeScript and Next.js, and Arabic and English interfaces built right-to-left first. I work with teams in Egypt, the Gulf, and Europe.",
+            sub: "I build multi-tenant and real-time SaaS. At Schoolz: live trip tracking and in-app chat for school transport. At Untap: one platform serving 120+ organizations from one codebase. Plus Zads, my own tutoring marketplace. Vue.js since 2018, as my main stack since 2022, with React, TypeScript and Next.js, and Arabic and English interfaces built right-to-left first. I work with teams in Egypt and the Gulf.",
             seeWork: "See my work", talk: "Talk to me", photoAlt: "Sayed Esmail",
         },
         marqueeLabel: "Skills",
@@ -76,7 +76,7 @@ export const ui = {
             pill: "متاح لأدوار أول وقيادة فرق، ولمشاريع حرة مختارة",
             kicker: "مهندس واجهات أمامية ومتكامل أول · القاهرة، مصر",
             h1: ["أنا ", "سيد", "، أبني منتجات ويب ", "تعمل"],
-            sub: "أبني منصات SaaS متعددة العملاء وفورية. في Schoolz: تتبع مباشر للرحلات ودردشة داخل التطبيق للنقل المدرسي. في Untap: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة. وZads: سوق دروس خصوصية خاص بي. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022، مع React وTypeScript وNext.js. وأبني الواجهات بالعربية والإنجليزية من اليمين إلى اليسار أولاً. أعمل مع فرق في مصر والخليج وأوروبا.",
+            sub: "أبني منصات SaaS متعددة العملاء وفورية. في Schoolz: تتبع مباشر للرحلات ودردشة داخل التطبيق للنقل المدرسي. في Untap: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة. وZads: سوق دروس خصوصية خاص بي. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022، مع React وTypeScript وNext.js. وأبني الواجهات بالعربية والإنجليزية من اليمين إلى اليسار أولاً. أعمل مع فرق في مصر والخليج.",
             seeWork: "شاهد أعمالي", talk: "تحدث معي", photoAlt: "سيد إسماعيل",
         },
         marqueeLabel: "المهارات",
@@ -220,7 +220,7 @@ export const workAr: Record<string, WorkAr> = {
     },
     yanfaa: {
         employer: client, role: "مطور واجهات أمامية",
-        description: "إعادة تصميم كاملة لموقع Yanfaa نفذتها بـ HTML وCSS متجاوبين.",
+        description: "إعادة تصميم كاملة لموقع Yanfaa، منصة تعلم عربية على الإنترنت، نفذتها بـ HTML وCSS متجاوبين.",
         contributions: [
             "أعدت تصميم الواجهة عبر الموقع ونفذتها كتخطيطات HTML وCSS متجاوبة للحاسوب والجوال.",
             "أبقيت أداء الواجهة ضمن نطاق العمل طوال إعادة التصميم.",
@@ -228,7 +228,7 @@ export const workAr: Record<string, WorkAr> = {
     },
     wellpal: {
         employer: client, role: "مطور واجهات أمامية",
-        description: "متجر مخصص على منصة Sylius للتجارة، مبني حول رحلة تسوق العميل.",
+        description: "متجر مخصص على منصة Sylius لـ WellPal، متجر للصحة والعافية، مبني حول رحلة تسوق العميل.",
         contributions: [
             "بنيت واجهة المتجر المخصصة على Sylius.",
             "شكّلت واجهة المتجر انطلاقاً من أبحاث تجربة المستخدم وأهداف العميل التجارية.",
@@ -274,7 +274,7 @@ export const articlesAr: Record<string, { title: string; excerpt: string; date: 
     },
     "realtime-tracking-optimization": {
         title: "تحسين WebSocket الفوري لأنظمة الأساطيل",
-        excerpt: "عرض عدد كبير من المركبات المتحركة فورياً قد يرهق المتصفح. إليك كيف حسّنا عرض Leaflet باستخدام استبعاد ما خارج الإطار وتأخير تحديث الإحداثيات.",
+        excerpt: "عرض عدد كبير من المركبات المتحركة فورياً قد يرهق المتصفح. إليك كيف حسّنا عرض علامات Google Maps باستخدام استبعاد ما خارج الإطار وتأخير تحديث الإحداثيات.",
         date: "05 مايو 2026",
     },
 };
