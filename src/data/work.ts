@@ -136,9 +136,9 @@ export const work: WorkItem[] = [
         category: "freelance",
         employer: "Own product",
         period: "Jan 2026–Present",
-        role: "Founder & Full-Stack Engineer",
+        role: "Full-Stack Engineer",
         description:
-            "Local tutoring marketplace for Egypt, in Arabic (RTL) and English, used by about 1,000 teachers and parents since launch. Own product, built alongside employment. Live at zads.app, source on GitHub.",
+            "Local tutoring marketplace for Egypt, in Arabic (RTL) and English, Own product, built alone alongside full-time employment. Live at zads.app, source on GitHub.",
         contributions: [
             "Built and run the whole product alone, from idea to production: a Next.js 16 App Router app (TypeScript, 42 routes) and a Node.js Express API on Prisma and PostgreSQL.",
             "Built geo-proximity teacher search, pricing logic and a contact-request flow that hides teacher phone numbers until a request is accepted.",
@@ -158,7 +158,7 @@ export const work: WorkItem[] = [
         title: "SiteSonar",
         category: "freelance",
         employer: "Own product",
-        role: "Founder & Full-Stack Engineer",
+        role: "Full-Stack Engineer",
         description:
             "My own idea and build: a free bilingual website checker that audits speed, security, exposed secrets, Google visibility and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
         contributions: [

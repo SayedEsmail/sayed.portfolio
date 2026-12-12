@@ -42,7 +42,7 @@ export default function AboutPage() {
                 <article className={`${panel} p-6 flex flex-col gap-3`}>
                     <p className={`m-0 ${eyebrow}`}>Alongside company work</p>
                     <h2 className="m-0 text-2xl font-extrabold text-ink">Independent projects</h2>
-                    <p className="m-0 text-sm leading-[1.8] text-ink-2">I’m the founder and full-stack engineer behind Zads, a live tutoring marketplace I built alongside employment. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.</p>
+                    <p className="m-0 text-sm leading-[1.8] text-ink-2">My independent products, built alone alongside full-time employment, include Zads, a live tutoring marketplace. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.</p>
                     <Link className="text-link mt-auto self-start !text-sm" href="/projects#freelance">Explore freelance work →</Link>
                 </article>
                 <article className={`${panel} p-6 flex flex-col gap-3`}>

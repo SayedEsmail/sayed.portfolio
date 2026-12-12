@@ -56,7 +56,7 @@ export const ui = {
             tagline: "Engineering interfaces. Understanding products.",
             bio: "I’m Sayed Esmail, a Senior Frontend Engineer with 10+ years in web development. Vue.js since 2018, as my main stack since 2022 (Vue 3), with commercial React, TypeScript and Redux experience. I also run my own live products on Next.js 16. I build multi-tenant and real-time SaaS: a platform serving 120+ organizations from one codebase (Untap), live trip tracking and in-app chat for 360 schools (Schoolz), and a bilingual Arabic/English marketplace built alone (Zads). I lead small teams, review code, and work across Node.js and Laravel backends. I’m based in Cairo (UTC+2), open to remote work and to relocating.",
             indepEyebrow: "Alongside company work", indepTitle: "Independent projects",
-            indepText: "I’m the founder and full-stack engineer behind Zads, a live tutoring marketplace I built alongside employment. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.",
+            indepText: "My independent products, built alone alongside full-time employment, include Zads, a live tutoring marketplace. Explore Zads, SiteSonar, and Fleet Billing, a school-bus subscription app, alongside Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex in my freelance portfolio.",
             indepLink: "Explore freelance work →",
             eduEyebrow: "Background", eduTitle: "Education & languages",
             edu: ["Bachelor of Arts, Philosophy", "Damanhour University · 2009–2013"],
@@ -121,7 +121,7 @@ export const ui = {
             tagline: "أهندس الواجهات. وأفهم المنتجات.",
             bio: "أنا سيد إسماعيل، مهندس واجهات أمامية أول بخبرة تزيد على 10 سنوات في تطوير الويب. أعمل بـ Vue.js منذ 2018، وهي مجموعتي الرئيسية منذ 2022 (Vue 3)، مع خبرة تجارية في React وTypeScript وRedux. ولدي منتجات حية خاصة بي على Next.js 16. أبني منصات SaaS متعددة العملاء وفورية: منصة تخدم أكثر من 120 مؤسسة من قاعدة شيفرة واحدة (Untap)، وتتبع مباشر للرحلات ودردشة داخل التطبيق لـ 360 مدرسة (Schoolz)، وسوق ثنائي اللغة بنيته وحدي (Zads). أقود فرقاً صغيرة وأراجع الشيفرة، وأعمل مع خلفيات Node.js وLaravel. مقيم في القاهرة (UTC+2)، ومتاح للعمل عن بُعد وللانتقال إلى بلد آخر.",
             indepEyebrow: "إلى جانب العمل في الشركات", indepTitle: "مشاريع مستقلة",
-            indepText: "أنا مؤسس Zads والمهندس المسؤول عنه، وهو سوق دروس خصوصية حي بنيته إلى جانب عملي الوظيفي. استعرض Zads وSiteSonar وFleet Billing، وهو تطبيق اشتراكات لحافلات المدارس، إلى جانب Yanfaa وWellpal وFundSeer وKadouscope وMovex في أعمالي الحرة.",
+            indepText: "من منتجاتي المستقلة، التي بنيتها وحدي إلى جانب عملي بدوام كامل، Zads وهو سوق دروس خصوصية حي. استعرض Zads وSiteSonar وFleet Billing، وهو تطبيق اشتراكات لحافلات المدارس، إلى جانب Yanfaa وWellpal وFundSeer وKadouscope وMovex في أعمالي الحرة.",
             indepLink: "استعرض أعمال العمل الحر ←",
             eduEyebrow: "الخلفية", eduTitle: "التعليم واللغات",
             edu: ["بكالوريوس آداب، فلسفة", "جامعة دمنهور · 2009–2013"],
@@ -190,8 +190,8 @@ export const workAr: Record<string, WorkAr> = {
         ],
     },
     zads: {
-        employer: personal, period: "يناير 2026 – الآن", role: "مؤسس ومهندس Full-Stack",
-        description: "سوق دروس خصوصية محلي لمصر، بالعربية (RTL) والإنجليزية، يستخدمه نحو 1,000 معلم وولي أمر منذ الإطلاق. منتجي الخاص، بنيته إلى جانب عملي الوظيفي. يعمل على zads.app والشيفرة على GitHub.",
+        employer: personal, period: "يناير 2026 – الآن", role: "مهندس Full-Stack",
+        description: "سوق دروس خصوصية محلي لمصر، بالعربية (RTL) والإنجليزية، منتجي الخاص، بنيته وحدي إلى جانب عملي بدوام كامل. يعمل على zads.app والشيفرة على GitHub.",
         contributions: [
             "بنيت المنتج كاملاً وأديره وحدي، من الفكرة إلى الإنتاج: تطبيق Next.js 16 App Router (TypeScript، 42 مساراً) وواجهة Node.js Express على Prisma وPostgreSQL.",
             "بنيت بحث المعلمين بالقرب الجغرافي ومنطق التسعير ومسار طلب التواصل الذي يخفي أرقام هواتف المعلمين حتى يُقبل الطلب.",
@@ -200,7 +200,7 @@ export const workAr: Record<string, WorkAr> = {
         ],
     },
     sitesonar: {
-        employer: personal, role: "مؤسس ومهندس Full-Stack",
+        employer: personal, role: "مهندس Full-Stack",
         description: "فكرتي وبنائي: أداة مجانية ثنائية اللغة لفحص المواقع تدقق السرعة والأمان والأسرار المكشوفة والظهور في Google والأطر القديمة، وتكتب ملخصات التقارير نموذج لغوي مستضاف ذاتياً (Ollama). Next.js 16 وTypeScript وPrisma على Neon PostgreSQL، وأكثر من 1,000 اختبار Vitest، على خادم Linux خاص بي.",
         contributions: [
             "ثمانية مجالات تدقيق، منها دعم العربية وجودة الصفحة وإعداد الخادم، وإصدارات Vue وNuxt وReact مقارنة بتواريخ انتهاء الدعم الرسمية.",
