@@ -81,7 +81,8 @@ export const work: WorkItem[] = [
             "Online car marketplace in Egypt for buying, selling, trading in and financing new and used cars from trusted dealers.",
         contributions: [
             "Co-designed the UI and UX of all the company's products: the admin, client and dealer dashboards, the public website and the mobile apps.",
-            "Built those designs in React, TypeScript, Redux and MUI as one of two frontend engineers in a team of seven: dashboards for listings, inventory and analytics, on a shared component library built from the Figma designs.",
+            "Built those designs in React, TypeScript and MUI as one of two frontend engineers in a team of seven, on a shared component library built from the Figma designs.",
+            "Built the dashboards for listings, inventory and analytics: data tables and lists, car photo uploads and role-based permissions, with Redux managing application state.",
             "Designed the used-car inspection checklist for web and mobile and built its web version: inspectors rate every part of the car by condition or score, producing a full evaluation before the car is listed for sale.",
         ],
         tags: ["React", "TypeScript", "Redux", "MUI", "Figma", "Dashboards", "Vehicle inspection"],
@@ -138,9 +139,10 @@ export const work: WorkItem[] = [
         period: "Jan 2026–Present",
         role: "Full-Stack Engineer",
         description:
-            "Local tutoring marketplace for Egypt, in Arabic (RTL) and English, Own product, built alone alongside full-time employment. Live at zads.app, source on GitHub.",
+            "Local tutoring marketplace for Egypt, in Arabic (RTL) and English. Own product, built alone alongside full-time employment. Live at zads.app, source on GitHub.",
         contributions: [
             "Built and run the whole product alone, from idea to production: a Next.js 16 App Router app (TypeScript, 42 routes) and a Node.js Express API on Prisma and PostgreSQL.",
+            "Built the React 19 interface with server and client components: forms on React Hook Form and Zod, data tables on TanStack Table, Zustand for UI state, and Playwright end-to-end tests in Arabic and English.",
             "Built geo-proximity teacher search, pricing logic and a contact-request flow that hides teacher phone numbers until a request is accepted.",
             "Rebuilt the first Nuxt 3 version in Next.js 16 (next-intl, Auth.js v5, CASL roles, Tailwind 4, shadcn/ui) with AI-assisted development that I planned and reviewed.",
             "Set up CI/CD on GitHub Actions: lint, build and HTTP integration tests against a real PostgreSQL before every Vercel deploy; the full stack also runs with Docker.",
@@ -160,7 +162,7 @@ export const work: WorkItem[] = [
         employer: "Own product",
         role: "Full-Stack Engineer",
         description:
-            "My own idea and build: a free bilingual website checker that audits speed, security, exposed secrets, Google visibility and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
+            "My own idea and build: a free bilingual website checker that audits speed, security, exposed secrets, Google visibility and outdated frameworks, with report summaries written by a self-hosted LLM (Ollama). Next.js 16 and React 19 with server components and no UI library, TypeScript, Prisma on Neon PostgreSQL, 1,000+ Vitest tests, on my own Linux VPS.",
         contributions: [
             "Eight audit areas, including Arabic support, page quality, server setup, and Vue, Nuxt and React versions checked against the official end-of-support dates.",
             "An SSRF-safe fetcher with rate limiting for scanning other people's sites.",

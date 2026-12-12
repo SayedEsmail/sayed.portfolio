@@ -439,7 +439,7 @@ Flutter rider and driver apps · Firebase notifications`,
         stack: [
             {
                 name: "Next.js 16 App Router, React 19, TypeScript",
-                role: "One web app for visitors, clients, teachers, and admins",
+                role: "One web app for visitors, clients, teachers, and admins; React Hook Form and Zod forms, TanStack Table, Zustand for UI state",
             },
             {
                 name: "next-intl, Auth.js v5, CASL",
@@ -573,7 +573,7 @@ Next.js 16 app (TypeScript) on my Linux VPS, behind Caddy
         ▼
 Prisma on Neon PostgreSQL`,
         stack: [
-            { name: "Next.js 16 and TypeScript", role: "Web app, report pages, and API routes" },
+            { name: "Next.js 16, React 19 and TypeScript", role: "Web app, report pages, and API routes; server components by default and no UI library" },
             { name: "Prisma and Neon PostgreSQL", role: "Scan and report storage" },
             { name: "Ollama", role: "Self-hosted LLM for report summaries and the assistant" },
             { name: "Vitest", role: "1,000+ tests across the audit modules, fetcher, and reports" },
