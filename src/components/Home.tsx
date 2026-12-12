@@ -45,7 +45,6 @@ const focusMotifs = [
 
 const serviceMeta = [
     { href: "https://sayed-hub.vercel.app/store-check", color: "#2F7CF6", external: true, icon: <svg {...svg} stroke="#2F7CF6"><path d="M3 9h18l-1.5 11h-15L3 9Z" /><path d="M8 9V6a4 4 0 0 1 8 0v3" /><path d="m9 14 2 2 4-4" /></svg> },
-    { href: "https://maqru.vercel.app", color: "#17A36A", external: true, icon: <svg {...svg} stroke="#17A36A"><circle cx="12" cy="12" r="3" /><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z" /></svg> },
     { href: "/migration", color: "#F0801A", external: false, icon: <svg {...svg} stroke="#F0801A"><path d="M21 12a9 9 0 0 1-15.5 6.2M3 12a9 9 0 0 1 15.5-6.2" /><path d="M21 4v5h-5M3 20v-5h5" /></svg> },
 ];
 
@@ -366,7 +365,7 @@ export default function Home() {
             <section id="services" aria-labelledby="services-title" className="relative overflow-hidden border-y border-line-soft scroll-mt-4" style={{ background: "var(--c-page)" }}>
                 <div className={`${wrap} relative pt-[72px] pb-[72px] pb-[72px] flex flex-col gap-6 scroll-mt-4`}>
                     <h2 id="services-title" className="m-0 text-2xl sm:text-3xl font-extrabold">{t.services.title}</h2>
-                    <div className="grid grid-cols-1 min-[560px]:grid-cols-2 min-[1024px]:grid-cols-3 gap-5">
+                    <div className="grid grid-cols-1 min-[560px]:grid-cols-2 gap-5">
                         {serviceMeta.map((s, i) => {
                             const inner = (
                                 <>
