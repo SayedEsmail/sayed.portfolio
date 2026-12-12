@@ -58,14 +58,14 @@ export const projects: Project[] = [
         description:
             "Schoolz's cloud platform for school and corporate transport, serving 360 schools and 3,800+ riders: trips, routes, live vehicle tracking, subscriptions, and operator-to-driver-to-passenger communication. I lead a small engineering team and built live trip tracking, in-app chat and the operations-management module across backend, web and mobile.",
         tags: ["Vue 3", "Laravel", "Node.js Socket.IO", "Flutter", "GPS tracking", "In-app chat", "CASL", "Arabic/English"],
-        heroImage: "/projects/routz/dashboard-blurred.jpg",
+        heroImage: "/projects/routz/dashboard-overview-v2.jpg",
         screenshots: [
             {
-                src: "/projects/routz/dashboard-blurred.jpg",
+                src: "/projects/routz/dashboard-overview-v2.jpg",
                 alt: "Routz control-room dashboard: totals for trips, riders, subscriptions and invoices, a priority queue, and the live map",
             },
             {
-                src: "/projects/routz/operations-blurred.jpg",
+                src: "/projects/routz/operations-v2.jpg",
                 alt: "Operations management: trips with their status and schedule, in a table with the names, captains and plates blurred",
             },
             {
