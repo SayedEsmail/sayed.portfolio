@@ -27,7 +27,7 @@ export const work: WorkItem[] = [
         period: "Jan 2025–Present",
         role: "Senior Full-Stack Engineer",
         description:
-            "School-transportation SaaS serving 360 schools and 3,800+ riders: Vue 3 client and super-admin dashboards, Flutter rider and driver apps, a Laravel API on MySQL and Redis, a Node.js Socket.IO service and Firebase notifications. Part-time consulting alongside Untap until Apr 2026, full-time since May 2026. The Routz and Routz Captain apps have passed 100K downloads across Google Play and the App Store, counting the earlier version of the app.",
+            "School-transportation SaaS serving 360 schools and 3,800+ riders: Vue 3 client and super-admin dashboards, Flutter mobile apps (four in total: two Routz, two Schoolz), a Laravel API on MySQL and Redis, a Node.js Socket.IO service and Firebase notifications. Part-time consulting alongside Untap until Apr 2026, full-time since May 2026. The company's four mobile apps (two Routz, two Schoolz) have passed 100K downloads across Google Play and the App Store, counting the earlier version of the app.",
         contributions: [
             "Lead a small engineering team alongside hands-on full-stack work; involved from day one in planning the product and choosing its stack.",
             "Built live trip tracking and in-app chat across backend, web and mobile (Node.js Socket.IO service, Laravel API, Vue dashboard, Flutter apps), used daily by operations teams, drivers and riders.",

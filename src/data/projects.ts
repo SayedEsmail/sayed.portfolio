@@ -116,7 +116,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 name: "Flutter and Firebase",
-                role: "Rider and driver apps with notifications; I added the tracking and chat features",
+                role: "The company's four mobile apps (two Routz, two Schoolz) with notifications; I worked on all four, adding the tracking and chat features",
             },
             {
                 name: "CASL and Sentry",
@@ -171,7 +171,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 metric: "Mobile apps",
-                value: "The Routz and Routz Captain apps have passed 100K downloads across Google Play and the App Store, counting the earlier version of the app",
+                value: "The company's four mobile apps (two Routz, two Schoolz) have passed 100K downloads across Google Play and the App Store, counting the earlier version of the app",
             },
             {
                 metric: "Delivery",
