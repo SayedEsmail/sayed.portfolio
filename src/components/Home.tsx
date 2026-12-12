@@ -16,10 +16,10 @@ const DEVTO = "https://dev.to/sayedesmail/what-migrating-a-vuetify-2-dashboard-t
 // Matches the approved CV skills block.
 const skills = [
     "Vue 3", "Pinia", "Vuetify", "Nuxt 3", "React", "Redux", "Zustand", "MUI", "Next.js 16", "Angular", "TypeScript", "JavaScript",
-    "Tailwind CSS", "Node.js", "Express", "Socket.IO", "Laravel", "Prisma", "PostgreSQL", "MySQL", "Redis", "REST APIs", "Firebase",
+    "Tailwind CSS", "Node.js", "Express", "Socket.IO", "Laravel", "Prisma", "PostgreSQL", "MySQL", "REST APIs", "Firebase",
     "Multi-tenant SaaS", "WebSockets", "CASL", "SurveyJS", "GrapesJS", "Arabic/English RTL", "Vitest", "Jest", "Playwright",
-    "GitHub Actions", "Docker", "Vite", "Vercel", "Linux VPS (Caddy)", "Sentry", "AWS S3", "Ollama", "Claude Code", "Stripe",
-    "Google Meet & Calendar", "Google Maps", "Flutter",
+    "GitHub Actions", "Docker", "Vite", "Sentry", "Ollama", "Claude Code", "Stripe",
+    "Google Meet & Calendar", "Google Maps", "PayTabs",
 ];
 
 const card = "pf-card bg-surface border border-line rounded-[20px]";
