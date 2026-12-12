@@ -31,7 +31,7 @@ export const ui = {
             companyEyebrow: "01 / Company work", companyTitle: "Built as part of a team.",
             companyText: "Schoolz / Routz, Untap, AutoTager, Botme, and earlier experience.",
             freelanceEyebrow: "02 / Freelance projects", freelanceTitle: "Own products and client work.",
-            freelanceText: "Zads, SiteSonar, Fleet Billing, Yanfaa, Wellpal, FundSeer, Kadouscope, and Movex. Products, redesigns, storefronts, and dashboards.",
+            freelanceText: "Zads, SiteSonar, Fleet Billing, Yanfaa, Wellpal, FundSeer, Kadouscope, Movex, and four Webdivs client websites. Products, redesigns, storefronts, and dashboards.",
             companyLink: "Explore company projects →", freelanceLink: "Explore freelance projects →",
             caseStudy: "Read case study", visit: "Visit website", companyTag: "Company work", freelanceTag: "Freelance",
         },
@@ -42,7 +42,7 @@ export const ui = {
         },
         services: {
             title: "Services", more: "Learn more →",
-            items: ["Salla & Zid store check", "Maqru accessibility", "Legacy Vue/Nuxt migration"],
+            items: ["Salla & Zid store check", "Legacy Vue/Nuxt migration"],
         },
         articles: {
             title: "Mini Technical Articles",
@@ -96,7 +96,7 @@ export const ui = {
             companyEyebrow: "01 / أعمال الشركات", companyTitle: "بُنيت ضمن فريق.",
             companyText: "Schoolz / Routz وUntap وAutoTager وBotme، وخبرة سابقة.",
             freelanceEyebrow: "02 / مشاريع العمل الحر", freelanceTitle: "منتجات خاصة وأعمال للعملاء.",
-            freelanceText: "Zads وSiteSonar وFleet Billing وYanfaa وWellpal وFundSeer وKadouscope وMovex. منتجات وإعادة تصميم ومتاجر ولوحات تحكم.",
+            freelanceText: "Zads وSiteSonar وFleet Billing وYanfaa وWellpal وFundSeer وKadouscope وMovex، وأربعة مواقع لعملاء Webdivs. منتجات وإعادة تصميم ومتاجر ولوحات تحكم.",
             companyLink: "استعرض مشاريع الشركات ←", freelanceLink: "استعرض مشاريع العمل الحر ←",
             caseStudy: "اقرأ دراسة الحالة", visit: "زيارة الموقع", companyTag: "أعمال الشركات", freelanceTag: "عمل حر",
         },
@@ -107,7 +107,7 @@ export const ui = {
         },
         services: {
             title: "الخدمات", more: "اعرف المزيد ←",
-            items: ["فحص متاجر سلة وزد", "مقروء لإمكانية الوصول", "تحديث المواقع القديمة"],
+            items: ["فحص متاجر سلة وزد", "تحديث المواقع القديمة"],
         },
         articles: {
             title: "مقالات تقنية قصيرة",
@@ -138,6 +138,7 @@ export interface WorkAr { description: string; role?: string; period?: string; e
 const personal = "منتج خاص بي";
 const openSource = "مشروع مفتوح المصدر";
 const client = "مشروع لعميل (عمل حر)";
+const webdivsClient = "مشروع لعميل في Webdivs";
 
 export const workAr: Record<string, WorkAr> = {
     "schoolz-routz": {
@@ -257,6 +258,42 @@ export const workAr: Record<string, WorkAr> = {
         contributions: [
             "بنيت واجهات متجاوبة لتتبع الشحنات.",
             "دمجت واجهة برمجة تتبع الشحنات في الواجهة.",
+        ],
+    },
+    "corefresh": {
+        employer: webdivsClient, role: "مطور ويب",
+        description: "موقع ثنائي اللغة لشركة Corefresh، مصدّر مصري للمنتجات الطازجة والمجمدة.",
+        contributions: [
+            "26 منتجاً في أربع فئات، مع قسم يعرض ما هو في موسمه هذا الشهر.",
+            "دليل طلب يساعد المستوردين على إعداد رسالة عرض سعر FOB أو CIF كاملة.",
+            "كل صفحة بالإنجليزية والعربية، مع تخطيط من اليمين إلى اليسار.",
+        ],
+    },
+    "agromoon": {
+        employer: webdivsClient, role: "مطور ويب",
+        description: "موقع ثنائي اللغة لشركة Agromoon، مصدّر مصري للمنتجات الطازجة.",
+        contributions: [
+            "14 منتجاً من الحمضيات والفاكهة والخضروات في كتالوج قابل للبحث.",
+            "عرض شهري لموسم كل محصول، مع صفحات عن الفرز والتحجيم والتعبئة.",
+            "طلب عرض سعر من ثلاث خطوات، بالإنجليزية أو العربية.",
+        ],
+    },
+    "green-hand": {
+        employer: webdivsClient, role: "مطور ويب",
+        description: "موقع ثنائي اللغة للتصدير الزراعي لشركة Green Hand Egypt.",
+        contributions: [
+            "كامل نطاق التصدير في كتالوج منظم واحد، مع المواصفات وخيارات التعبئة.",
+            "شرح لعملية الشركة من المزرعة حتى الشحن للمشترين الدوليين.",
+            "طلب عرض سعر مفصل، بالإنجليزية أو العربية مع تخطيط من اليمين إلى اليسار.",
+        ],
+    },
+    "7i-gears": {
+        employer: webdivsClient, role: "مطور ويب",
+        description: "موقع فعالية ثنائي اللغة لمعرض 7i-Gears Africa Expo الصناعي متعدد القطاعات.",
+        contributions: [
+            "دليل منظم للعارضين واستعراض للبرنامج.",
+            "مسارات تسجيل تجمع اهتمام العارضين وزوار المعرض.",
+            "بالإنجليزية والعربية، مع تخطيط من اليمين إلى اليسار.",
         ],
     },
 };

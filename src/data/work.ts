@@ -294,4 +294,84 @@ export const work: WorkItem[] = [
             alt: "Movex shipment route cover illustration",
         },
     },
+    {
+        slug: "corefresh",
+        title: "Corefresh",
+        category: "freelance",
+        employer: "Webdivs client project",
+        role: "Web Developer",
+        description:
+            "A bilingual export website for Corefresh, an Egyptian exporter of fresh and frozen produce.",
+        contributions: [
+            "26 products in four categories, with a block showing what is in season this month.",
+            "A request guide that helps importers prepare a complete FOB or CIF quote email.",
+            "Every page in English and Arabic, with right-to-left layout.",
+        ],
+        tags: ["Export website", "Catalogue", "Quote request", "Arabic/English RTL"],
+        image: {
+            src: "/projects/clients/corefresh.jpg",
+            alt: "Corefresh home page with the headline Grown in the Nile sun, packed for global ports, and a Request FOB / CIF quote button",
+        },
+        liveUrl: "https://corefresh-eg.com/",
+    },
+    {
+        slug: "agromoon",
+        title: "Agromoon",
+        category: "freelance",
+        employer: "Webdivs client project",
+        role: "Web Developer",
+        description:
+            "A bilingual export website for Agromoon, an Egyptian exporter of fresh produce.",
+        contributions: [
+            "14 citrus, fruit and vegetable products in a searchable catalogue.",
+            "A month-by-month view of when each crop is in season, plus pages on sorting, sizing and packing.",
+            "A three-step quote request, in English or Arabic.",
+        ],
+        tags: ["Export website", "Searchable catalogue", "Seasons", "Arabic/English RTL"],
+        image: {
+            src: "/projects/clients/agromoon.jpg",
+            alt: "Agromoon home page for an Egyptian fresh produce exporter",
+        },
+        liveUrl: "https://agromoon-eg.com/",
+    },
+    {
+        slug: "green-hand",
+        title: "Green Hand Egypt",
+        category: "freelance",
+        employer: "Webdivs client project",
+        role: "Web Developer",
+        description:
+            "A bilingual agricultural export website for Green Hand Egypt.",
+        contributions: [
+            "The full export range in one structured catalogue, with specifications and packing options.",
+            "The company's farm-to-shipment process, explained for international buyers.",
+            "A detailed quote request, in English or Arabic with right-to-left layout.",
+        ],
+        tags: ["Export website", "Catalogue", "Quote request", "Arabic/English RTL"],
+        image: {
+            src: "/projects/clients/green-hand.jpg",
+            alt: "Green Hand Egypt home page for an agricultural exporter",
+        },
+        liveUrl: "https://greenhandegypt.com/",
+    },
+    {
+        slug: "7i-gears",
+        title: "7i-Gears Africa Expo",
+        category: "freelance",
+        employer: "Webdivs client project",
+        role: "Web Developer",
+        description:
+            "A bilingual event website for 7i-Gears Africa Expo, a multi-sector industrial expo.",
+        contributions: [
+            "A structured exhibitor directory and programme discovery.",
+            "Registration journeys that collect interest from exhibitors and trade visitors.",
+            "English and Arabic, with right-to-left layout.",
+        ],
+        tags: ["Event website", "Exhibitor directory", "Registration", "Arabic/English RTL"],
+        image: {
+            src: "/projects/clients/7igears.jpg",
+            alt: "7i-Gears Africa Expo home page",
+        },
+        liveUrl: "https://7igears.com/",
+    },
 ];
