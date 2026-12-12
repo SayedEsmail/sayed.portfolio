@@ -116,7 +116,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 name: "Flutter and Firebase",
-                role: "Rider and driver apps with notifications; I added the tracking and chat features",
+                role: "Rider and driver apps with notifications; the two apps have 10K+ downloads on Google Play, and I added the tracking and chat features",
             },
             {
                 name: "CASL and Sentry",
@@ -194,8 +194,8 @@ Flutter rider and driver apps · Firebase notifications`,
                 justification: "Riders who do not use the mobile apps can still subscribe, so operators handle every rider in the same dashboard.",
             },
             {
-                decision: "Mapping and geocoding APIs rather than a custom map stack",
-                justification: "Route planning and stop search depend on accurate geocoding; the APIs let the team focus on the workflows around the map.",
+                decision: "Google Maps rather than a custom map stack",
+                justification: "Route planning and stop search depend on accurate geocoding; Google Maps lets the team focus on the workflows around the map.",
             },
         ],
         liveUrl: "https://routz.me",
@@ -257,13 +257,13 @@ Flutter rider and driver apps · Firebase notifications`,
         team:
             "Senior Frontend Engineer from Dec 2022; Frontend Team Lead from Jan 2025 (about four engineers): architecture decisions, code reviews, coaching, and owning critical production issues.",
         summary:
-            "Untap gives organizations one platform to run innovation programs, competitions, hackathons, and grants, with courses, mentorship, and events. It serves 120+ organizations and 1M+ participants, and each client gets its own branded portal on its own domain. I joined in December 2022 as Senior Frontend Engineer and led the frontend team from January 2025 until I left in April 2026. My work covered the builders, the AI features, a Node.js service for per-client SEO, and the mentorship module. It also covered performance and the frontend fixes for the external ISO 27001:2022 audit.",
+            "Untap gives organizations one platform to run innovation programs, competitions, hackathons, and grants, with courses, mentorship, and events. It serves 120+ organizations and 1M+ participants, with 500+ programs run on it, and each client gets its own branded portal on its own domain. I joined in December 2022 as Senior Frontend Engineer and led the frontend team from January 2025 until I left in April 2026. My work covered the builders, the AI features, a Node.js service for per-client SEO, and the mentorship module. It also covered performance and the frontend fixes for the external ISO 27001:2022 audit.",
         featured: true,
         order: 2,
         problem:
             "An innovation office, a hackathon organizer, and a photography award such as Environmental Photographer of the Year (a CIWEM case study published on untap.tech) run very different programs. All of them need the same building blocks: a branded portal, a submission form, rounds of evaluation with judges, and reporting. Untap had to serve 120+ organizations from one product, each with its own theme, roles, domain, and configuration.\n\nOn the frontend that meant one codebase for three experiences and builders that program teams could use without developers. It also meant screens that stayed fast as the data grew.",
         architecture:
-            "One Vue 3 codebase (JavaScript) serves the super-admin, the client dashboard, and each client's portal on its own domain. At boot the app reads the domain and routes into the right experience. Each tenant loads its own theme, permission roles, and runtime configuration, so 120+ organizations run from the same build.\n\nProgram teams set up their programs with two builders that I customized heavily. The form builder on SurveyJS handles submission and judging forms. The page builder on GrapesJS cut landing pages from days of coding to hours. With the backend team I added AI features on top: forms and pages generated or edited from a prompt, and criteria-based screening of submissions before manual judging. I also built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events, and Stripe for paid submissions.\n\nSearch and link previews needed per-client meta and Open Graph data, which a client-rendered Vue app cannot serve. The requirement arrived midway through the project. The options were to rebuild the portal in Next.js or to add a server-side layer. I proposed the second and wrote the Node.js service myself. It renders each platform's and program's meta and Open Graph data into the Vue pages on request.\n\nFor performance I virtualized the submissions table, the heaviest screen, with settings for on-demand columns and lighter API payloads agreed with the backend. I also cut the CI build from 7 to about 3.5 minutes. For the external ISO 27001:2022 audit I fixed 10+ frontend findings. Auth tokens moved from localStorage to HTTP-only cookies, and outdated or untrusted packages were updated or replaced.",
+            "One Vue 3 codebase (JavaScript) serves the super-admin, the client dashboard, and each client's portal on its own domain. At boot the app reads the domain and routes into the right experience. Each tenant loads its own theme, permission roles, and runtime configuration, so 120+ organizations run from the same build. I laid the foundations of this multi-tenant architecture on the frontend.\n\nProgram teams set up their programs with two builders that I customized heavily. The form builder on SurveyJS handles submission and judging forms. The page builder on GrapesJS cut landing pages from days of coding to hours. With the backend team I added AI features on top: forms and pages generated or edited from a prompt, and criteria-based screening of submissions before manual judging. I also built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events, and Stripe for paid submissions.\n\nSearch and link previews needed per-client meta and Open Graph data, which a client-rendered Vue app cannot serve. The requirement arrived midway through the project. The options were to rebuild the portal in Next.js or to add a server-side layer. I proposed the second and wrote the Node.js service myself. It renders each platform's and program's meta and Open Graph data into the Vue pages on request.\n\nFor performance I virtualized the submissions table, the heaviest screen, with settings for on-demand columns and lighter API payloads agreed with the backend. I also cut the CI build from 7 to about 3.5 minutes. For the external ISO 27001:2022 audit I fixed 10+ frontend findings. Auth tokens moved from localStorage to HTTP-only cookies, and outdated or untrusted packages were updated or replaced.",
         architectureDiagram: `One Vue 3 codebase (JavaScript), routed by domain at boot
         ├── Super-admin (Untap staff)
         ├── Client dashboard (per tenant: theme · roles · runtime config)
@@ -326,7 +326,7 @@ Flutter rider and driver apps · Firebase notifications`,
             },
             {
                 title: "Passing the frontend part of an ISO 27001:2022 audit",
-                solution: "Fixed 10+ findings of the external audit: moved auth tokens from localStorage to HTTP-only cookies and updated or replaced outdated and untrusted packages.",
+                solution: "Fixed 10+ findings of the external audit: moved auth tokens from localStorage to HTTP-only cookies and updated or replaced outdated and untrusted packages. The ISO 27001 certification was completed.",
             },
             {
                 title: "Mentorship, events, and paid submissions",

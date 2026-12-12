@@ -27,7 +27,7 @@ export const work: WorkItem[] = [
         period: "Jan 2025–Present",
         role: "Senior Full-Stack Engineer",
         description:
-            "School-transportation SaaS serving 360 schools and 3,800+ riders: Vue 3 client and super-admin dashboards, Flutter rider and driver apps, a Laravel API on MySQL and Redis, a Node.js Socket.IO service and Firebase notifications. Part-time consulting alongside Untap until Apr 2026, full-time since May 2026.",
+            "School-transportation SaaS serving 360 schools and 3,800+ riders: Vue 3 client and super-admin dashboards, Flutter rider and driver apps (10K+ downloads on Google Play across the two), a Laravel API on MySQL and Redis, a Node.js Socket.IO service and Firebase notifications. Part-time consulting alongside Untap until Apr 2026, full-time since May 2026.",
         contributions: [
             "Lead a small engineering team alongside hands-on full-stack work; involved from day one in planning the product and choosing its stack.",
             "Built live trip tracking and in-app chat across backend, web and mobile (Node.js Socket.IO service, Laravel API, Vue dashboard, Flutter apps), used daily by operations teams, drivers and riders.",
@@ -52,14 +52,15 @@ export const work: WorkItem[] = [
         period: "Dec 2022–Apr 2026",
         role: "Senior Frontend Engineer & Team Lead",
         description:
-            "SaaS platform for innovation programs, competitions, hackathons and grants, with courses, mentorship and events, serving 120+ organizations and 1M+ participants. One Vue 3 codebase serves the super-admin, the client dashboard and each client's portal on its own domain.",
+            "SaaS platform for innovation programs, competitions, hackathons and grants, with courses, mentorship and events, serving 120+ organizations and 1M+ participants, with 500+ programs run on it. One Vue 3 codebase serves the super-admin, the client dashboard and each client's portal on its own domain.",
         contributions: [
             "Led the frontend team from January 2025 (architecture, code reviews, coaching engineers) while staying hands-on and owning critical production issues; joined in 2022 as Senior Frontend Engineer and helped plan the dashboard and choose its stack.",
+            "Laid the foundations of the multi-tenant architecture on the frontend: per-client themes, permission roles and runtime settings.",
             "Built the form builder on SurveyJS (submission and judging forms with heavily customized elements) and the page builder on GrapesJS (landing pages in hours instead of days of coding).",
             "Built the AI features with the backend team: forms and pages generated or edited from a prompt, and criteria-based AI screening of submissions before manual judging.",
             "Designed and wrote a server-side Node.js service that solved per-client SEO without rewriting the portal in Next.js: it renders each platform's and program's meta and Open Graph data into the Vue pages on request.",
             "Built the mentorship module and, with the backend team, its integrations: Google Meet for sessions, Google Calendar for events and Stripe for paid submissions.",
-            "Raised performance and security: virtualized the submissions table, the heaviest screen; cut the CI build from 7 to about 3.5 minutes; and fixed 10+ frontend findings of the external ISO 27001:2022 audit.",
+            "Raised performance and security: virtualized the submissions table, the heaviest screen; cut the CI build from 7 to about 3.5 minutes; and fixed 10+ frontend findings of the external ISO 27001:2022 audit, after which the ISO 27001 certification was completed.",
         ],
         tags: ["Vue 3", "Multi-tenant SaaS", "SurveyJS", "GrapesJS", "AI features", "Node.js", "Stripe", "ISO 27001"],
         image: {
@@ -103,7 +104,7 @@ export const work: WorkItem[] = [
             "No-code chatbot platform: businesses build bots with a drag-and-drop workflow builder and publish them to Messenger and WhatsApp, as support assistants or as e-commerce bots (Botme Shops).",
         contributions: [
             "Owned the UI and UX design and the frontend of the platform (Angular, Vue 2), as one of two frontend engineers in a team of eight.",
-            "Built the drag-and-drop workflow builder in Angular, where customers design their bot and publish it to Messenger and WhatsApp.",
+            "Built the drag-and-drop workflow builder in Angular, where customers design their bot and publish it to Messenger and WhatsApp, and designed the user flows of the bot editor.",
             "Designed and built the whole frontend of Botme Shops, an e-commerce product on Sylius: customized its Twig templates into the product's own theme and added Vue.js components; shown at Facebook's F8 Refresh 2021.",
         ],
         tags: ["Angular", "Vue 2", "Sylius", "Twig", "Chatbots", "Workflow automation", "E-commerce"],
